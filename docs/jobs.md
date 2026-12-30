@@ -1,6 +1,6 @@
 # 中车校招岗位投递清单（自动筛选）
 
-> 生成时间：2026-12-29 05:41
+> 生成时间：2026-12-30 04:42
 > 统计：共 548 个在招岗位，命中筛选 237 个
 > 数据源：中车招聘云平台公开 API（suite=SU64d47c466202cc36e27a52d4）
 
@@ -8,497 +8,497 @@
 
 | 公司 | 岗位 | 地点 | 学历 | 截止日期 | 项目 | 岗位编码 | 命中维度 | 详情 |
 |------|------|------|------|----------|------|----------|----------|------|
-| 中车西安车辆有限公司 | 工程技术管理 | 西安市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9a8ef95e0f494d829cf119 |
-| 中车沈阳机车车辆有限公司 | 工艺、设备管理 | 沈阳市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa76d57ded00b8cb6a0bc18 |
-| 科创二十二所 | 科创二十二所 车联网平台开发工程师 | 北京市 | 硕士研究生及以上 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6af3fc2f500f5e5fedd8cb16 |
-| 中车资阳机车有限公司 | 文化推广专员 | 资阳市 | 硕士研究生 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6af13216500f5e5fedd661ab |
-| 沃顿科技股份有限公司 | 设备开发管理工程师 | 贵阳市 | 本科及以上 | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aed8184500f5e5fedb3f271 |
-| 沃顿科技股份有限公司 | 膜产品设计开发工程师 | 贵阳市、南京市 | 硕士研究生及以上 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68be711889a3b937c16dd77a |
-| 中车北京二七机车有限公司 | 孵化项目管理专员 | 北京市-丰台区 | 硕士研究生及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa2247642efacd59049e490 |
-| 中车北京二七机车有限公司 | 档案管理专员 | 北京市-丰台区 | 硕士研究生及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa2258dded00b8cb6999a28 |
-| 中车北京二七机车有限公司 | 园区智慧运营 | 北京市-丰台区 | 硕士研究生及以上 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa225835e0f494d82a6834d |
-| 中车戚墅堰机车车辆工艺研究所股份有限公司 | 铸造工程师 | 常州市 | 本科及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6ade9fa5b6fae46f679a584f |
-| 中车青岛四方车辆研究所有限公司 | 产业发展管理（校园招聘） | 青岛市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6acdc7f0b6fae46f6781aca4 |
-| 中国中车（香港）有限公司 | 信息化管理岗 | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6acca5c5f0cfabf2b4ecdfe3 |
-| 中车唐山机车车辆有限公司 | 电气工程师 | 台州市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6abc79c0fea5e04bda81af2f |
-| 中车大连电力牵引研发中心有限公司 | 数智化工程师 | 大连市 | 本科及以上 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6ab2400d15a82a89c302bf0e |
-| 中车大连电力牵引研发中心有限公司 | 质量技术工程师 | 大连市 | 本科及以上 | — |  |  | 测试,电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6ab2400ef0cfabf2b4d19f3c |
-| 中车大连电力牵引研发中心有限公司 | 电子工艺师 | 大连市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6ab2400ef0cfabf2b4d19f3f |
-| 中车大连电力牵引研发中心有限公司 | 电气工艺师 | 大连市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6ab2400d15a82a89c302bf0b |
-| 广州电力机车有限公司 | 软件设计师 | 广州市-花都区 | 本科及以上 | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aad031015a82a89c3fad6cd |
-| 广州电力机车有限公司 | 液压系统设计师 | 广州市-花都区 | 本科 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aad030215a82a89c3fad6b3 |
-| 中车工业研究院有限公司 | 共性技术研究工程师 | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aac980715a82a89c3f8bd4d |
-| 中车广东轨道交通车辆有限公司 | 质量工程师 | 江门市 | 本科及以上 | — |  |  | 测试,电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab537bfea5e04bda6b5385 |
-| 中车广东轨道交通车辆有限公司 | 设计师 | 江门市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab52d7fea5e04bda6b51a2 |
-| 中车广东轨道交通车辆有限公司 | 工艺师 | 江门市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab4ddffea5e04bda6b4839 |
-| 中车广东轨道交通车辆有限公司 | 业务应用数字工程师 | 江门市 | 本科及以上 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab4ba815a82a89c3f6a521 |
-| 中车广东轨道交通车辆有限公司 | 诊断工程师 | 东莞市、佛山市、广州市、惠州市、江门市、清远市、深圳市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab4ad9fea5e04bda6b42f1 |
-| 中车大连机车研究所有限公司 | 工艺质量类（长春） | 长春市 | 本科及以上 | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aaa8a7afea5e04bda6a2a44 |
-| 中车大连机车研究所有限公司 | 研发类（硬件） | 大连市-甘井子区 | 硕士研究生及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aaa863bfea5e04bda6a21a1 |
-| 中车大连机车研究所有限公司 | 质量类 | 大连市-旅顺口区 | 本科及以上 | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aaa859bf0cfabf2b4c3f94b |
-| 中车大连机车研究所有限公司 | 工艺类（电子电气） | 大连市-旅顺口区 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aaa840f15a82a89c3f585e2 |
-| 中车工业研究院有限公司 | 智能工厂技术研究岗 | 北京市 | 硕士研究生及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aaa49a215a82a89c3f4f79e |
-| 中车工业研究院有限公司 | 工业人工智能业务架构研究岗 | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aaa49b315a82a89c3f4f7d0 |
-| 中车工业研究院有限公司 | 智能运维与管理研究岗 | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aaa49b5fea5e04bda69832a |
-| 中车工业研究院有限公司 | 数据科学技术研究岗 | 北京市 | 硕士研究生及以上 | — |  |  | 自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aaa49b4fea5e04bda698326 |
-| 中车工业研究院有限公司 | 智能平台技术研究岗 | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aaa49b415a82a89c3f4f7d4 |
-| 中车工业研究院有限公司 | 智能算法技术研究岗 | 北京市 | 博士研究生及以上 | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aaa49b315a82a89c3f4f7ce |
-| 中车资阳机车有限公司 | 市场开发技术工程师 | 资阳市 | 本科及以上 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68be711889a3b937c16dd7ce |
-| 中车资阳机车有限公司 | 软件开发设计师 | 资阳市 | 硕士研究生及以上 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68be711889a3b937c16dd7ca |
-| 中车兰州机车有限公司 | 风电工艺师 （海上钢塔结构） | 百色市、哈密市、酒泉市-玉门市、烟台市-蓬莱市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7d0fd42efacd590526efb |
-| 中车兰州机车有限公司 | 风电工艺师 （陆上混塔结构） | 百色市、哈密市、佳木斯市、酒泉市-玉门市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7d10bded00b8cb6a1d80c |
-| 中车兰州机车有限公司 | 风电工艺师 （陆上钢塔结构） | 百色市、哈密市、佳木斯市、酒泉市-玉门市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7d10cded00b8cb6a1d80f |
-| 中车兰州机车有限公司 | 机车检修工艺师（机械） | 兰州市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7d10dded00b8cb6a1d813 |
-| 中车兰州机车有限公司 | 机车检修工艺师（电气） | 兰州市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7d10b5e0f494d82af2a3c |
-| 中车兰州机车有限公司 | 电气系统设计师 | 兰州市 | 硕士研究生及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68b645c489a3b937c1529931 |
-| 中车兰州机车有限公司 | 焊接工艺师 | 兰州市 | 本科及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7d10c38cb5261fe64dd84 |
-| 中车兰州机车有限公司 | 电气工程师 | 兰州市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7d10c5e0f494d82af2a43 |
-| 中车兰州机车有限公司 | 售后服务工程师（机械） | 兰州市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7d122ded00b8cb6a1d843 |
-| 中车兰州机车有限公司 | 售后服务工程师（电气） | 兰州市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7d1215e0f494d82af2a6e |
-| 中车兰州机车有限公司 | 物资信息系统运维工程师 | 兰州市 | 本科及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7d1225e0f494d82af2a75 |
-| 中车时代电动汽车股份有限公司 | 海外服务工程师 | 宁波市 | 本科 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7a37a5e0f494d82ae722d |
-| 中车时代电动汽车股份有限公司 | 电气工艺专员 | 宁波市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7a2065e0f494d82ae6e2a |
-| 中车时代电动汽车股份有限公司 | 电气设计工程师 | 宁波市 | 硕士研究生 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7a0bbded00b8cb6a127cb |
-| 中车时代电动汽车股份有限公司 | 软件设计工程师 | 宁波市 | 硕士研究生 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7a04f38cb5261fe645acd |
-| 中车时代电动汽车股份有限公司 | 车身骨架设计工程师 | 常德市 | 硕士研究生及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa793ff5e0f494d82ae019a |
-| 中车时代电动汽车股份有限公司 | 内外饰设计工程师 | 常德市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa793f6ded00b8cb6a1065b |
-| 中车时代电动汽车股份有限公司 | 车身开闭件设计工程师 | 常德市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa793eb38cb5261fe64393e |
-| 中车时代电动汽车股份有限公司 | 车身附件设计工程师 | 常德市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa793de5e0f494d82ae0160 |
-| 中车时代电动汽车股份有限公司 | 动力附件设计师 | 株洲市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7939642efacd59051caac |
-| 中车时代电动汽车股份有限公司 | 悬架设计师 | 株洲市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa793825e0f494d82ae007f |
-| 中车时代电动汽车股份有限公司 | 转向设计师 | 株洲市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7937238cb5261fe64381b |
-| 中车时代电动汽车股份有限公司 | 水暖设计师 | 株洲市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7934b5e0f494d82adfff6 |
-| 中车时代电动汽车股份有限公司 | 车架设计师 | 株洲市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7933738cb5261fe643788 |
-| 中车时代电动汽车股份有限公司 | 制动设计师 | 株洲市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7932b42efacd59051c983 |
-| 中车时代电动汽车股份有限公司 | 电气工程师 | 株洲市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7928e42efacd59051c7a8 |
-| 中车时代电动汽车股份有限公司 | BMS软件工程师 | 株洲市 | 本科及以上 | — |  |  | 自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7927d38cb5261fe643597 |
-| 中车时代电动汽车股份有限公司 | 云平台运维工程师 | 株洲市 | 硕士研究生及以上 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7920bded00b8cb6a10154 |
-| 中车时代电动汽车股份有限公司 | 电气工艺专员 | 常德市 | 本科及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa791c6ded00b8cb6a100ae |
-| 中车时代电动汽车股份有限公司 | 自动化工艺专员 | 常德市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa791a638cb5261fe643379 |
-| 中车时代电动汽车股份有限公司 | 整车调试专员 | 株洲市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7919aded00b8cb6a10041 |
-| 中车时代电动汽车股份有限公司 | 焊接工艺专员 | 株洲市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7913fded00b8cb6a0ff93 |
-| 中车时代电动汽车股份有限公司 | 智能制造工艺专员 | 常德市、株洲市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa78e9838cb5261fe642c9d |
-| 中车时代电动汽车股份有限公司 | 低压电气工程师 | 株洲市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa78e235e0f494d82adf3c9 |
-| 中车时代电动汽车股份有限公司 | 质量改善工程师 | 宁波市 | 本科及以上 | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa78ceeded00b8cb6a0f711 |
-| 中车时代电动汽车股份有限公司 | 质量策划工程师 | 株洲市 | 本科及以上 | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa78cd542efacd59051b51b |
-| 中车时代电动汽车股份有限公司 | 数字化质量工程师 | 株洲市 | 本科及以上 | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa78c9d42efacd59051b4b6 |
-| 中车时代电动汽车股份有限公司 | 质量体系工程师 | 株洲市 | 本科及以上 | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa78c7d38cb5261fe6428a7 |
-| 中车科技园发展有限公司 | 招商运营 | 全部地区 | 硕士研究生及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa20efdded00b8cb69965f6 |
-| 中车科技园发展有限公司 | 柳州中车长鸣文化科技有限公司信息化管理专员 | 柳州市 | 本科及以上 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa215fcded00b8cb699701a |
-| 中车青岛四方机车车辆股份有限公司 | 力学类工程师 （研发/设计/工艺/质量/数据/算法） | 青岛市-城阳区 | 硕士研究生及以上 | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa3bd5542efacd5904c5c96 |
-| 中车国际有限公司 | 质量专员 | 北京市 | 硕士研究生及以上 | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa3b9165e0f494d82a938ef |
-| 中车国际有限公司 | 数智供应链业务专员 | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa3b7b35e0f494d82a9358b |
-| 中车青岛四方机车车辆股份有限公司 | 电气类工程师 （研发/设计/工艺/质量/数据/算法） | 青岛市-城阳区 | 硕士研究生及以上 | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa12ac442efacd59048ceda |
-| 中车青岛四方机车车辆股份有限公司 | AI/算法类工程师（研发/设计/工艺/质量/数据/算法） | 青岛市-城阳区 | 硕士研究生及以上 | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa12ac6ded00b8cb6986292 |
-| 中车青岛四方机车车辆股份有限公司 | 车辆机械类工程师 （研发/设计/工艺/质量/数据/算法） | 青岛市-城阳区 | 硕士研究生及以上 | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa12ac538cb5261fe5b97fe |
-| 中车青岛四方机车车辆股份有限公司 | 控制硬件类工程师（研发/设计/工艺/质量/数据/算法） | 青岛市-城阳区 | 硕士研究生及以上 | — |  |  | 测试,电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa12ac55e0f494d82a53271 |
-| 中车青岛四方机车车辆股份有限公司 | 材料化工类工程师 （研发/设计/工艺/质量/数据/算法） | 青岛市-城阳区 | 硕士研究生及以上 | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa12ac442efacd59048ced7 |
-| 中车青岛四方机车车辆股份有限公司 | 数字类工程师（研发/设计/工艺/质量/数据/算法） | 青岛市-城阳区 | 硕士研究生及以上 | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa12ac538cb5261fe5b9804 |
-| 中车青岛四方机车车辆股份有限公司 | 产线操作岗 | 青岛市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa132085e0f494d82a54486 |
-| 江苏中车氢芯动力科技有限公司 | 系统开发工程师 | 苏州市-张家港市 | 硕士研究生及以上 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b055e0f494d82a7412c |
-| 江苏中车氢芯动力科技有限公司 | 电气工程师 | 苏州市-张家港市 | 硕士研究生及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b0238cb5261fe5dc48b |
-| 江苏中车氢芯动力科技有限公司 | 软件工程师 | 苏州市-张家港市 | 硕士研究生及以上 | — |  |  | 自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b0242efacd5904aacfc |
-| 株洲中车特种装备科技有限公司 | 电气设计师 | 株洲市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b0438cb5261fe5dc49e |
-| 株洲中车特种装备科技有限公司 | 系统设计师 | 株洲市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b05ded00b8cb69a6229 |
-| 株洲中车特种装备科技有限公司 | 机械设计师 | 株洲市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b0538cb5261fe5dc4a4 |
-| 株洲中车特种装备科技有限公司 | 焊接工艺师 | 株洲市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b06ded00b8cb69a6231 |
-| 中车智慧产业投资上海有限公司 | 机械工程师 | 上海市 | 硕士研究生及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b0338cb5261fe5dc498 |
-| 中车智慧产业投资上海有限公司 | 软件工程师 | 武汉市 | 硕士研究生及以上 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b04ded00b8cb69a621f |
-| 中车智慧产业投资上海有限公司 | 电气调试工程师 | 武汉市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b045e0f494d82a74129 |
-| 中车智慧产业投资上海有限公司 | 机器人调试工程师 | 武汉市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b0438cb5261fe5dc49a |
-| 中车智慧产业投资上海有限公司 | 算法工程师 | 上海市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b0442efacd5904aad0c |
-| 中车智慧产业投资上海有限公司 | 机器视觉工程师 | 上海市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b0542efacd5904aad12 |
-| 中车时代电动汽车股份有限公司 | 高压电气工程师 | 株洲市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa24b2538cb5261fe5d2999 |
-| 中车时代电动汽车股份有限公司 | 网络安全管理员 | 株洲市 | 硕士研究生及以上 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa244b65e0f494d82a6ac36 |
-| 中车时代电动汽车股份有限公司 | AI开发工程师 | 株洲市 | 硕士研究生及以上 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa22b4542efacd59049f623 |
-| 中车时代电动汽车股份有限公司 | 研发质量工程师 | 株洲市 | 本科及以上 | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa2268142efacd59049ea36 |
-| 中车时代电动汽车股份有限公司 | Java/嵌入式工程师（科创22所） | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa22623ded00b8cb6999ce3 |
-| 中国中车（香港）有限公司 | 工程技术岗 | 北京市、其他国家/地区 | 硕士研究生及以上 | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa2241e5e0f494d82a67ed0 |
-| 中车时代电动汽车股份有限公司 | 整车信息安全测试工程师 | 株洲市 | 硕士研究生及以上 | — |  |  | 测试,电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa2145e42efacd59049bd98 |
-| 中车时代电动汽车股份有限公司 | 整车道路试验工程师 | 株洲市 | 硕士研究生及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa211bb5e0f494d82a650bc |
-| 中车时代电动汽车股份有限公司 | 电驱动试验工程师 | 株洲市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa210165e0f494d82a64e63 |
-| 中车北京南口机械有限公司 | 电气工程师 | 北京市-昌平区 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa205465e0f494d82a63bc7 |
-| 中车北京南口机械有限公司 | 市场开发 | 北京市-昌平区 | 本科及以上 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa2049b5e0f494d82a63b2a |
-| 中车智能交通运营管理有限公司 | 运营维保管理岗 | 无锡市 | 硕士研究生及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa1363d38cb5261fe5bac18 |
-| 中车大连机车研究所有限公司 | 研发类（软件） | 大连市-甘井子区 | 硕士研究生及以上 | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa114da42efacd5904870b3 |
-| 中车大连机车研究所有限公司 | 研发类（电子电气） | 大连市-甘井子区 | 硕士研究生及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa8ccf0fea5e04bda666342 |
-| 中车哈尔滨车辆有限公司 | 软件工程师 | 哈尔滨市 | 本科及以上 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa1131938cb5261fe5b548a |
-| 中车哈尔滨车辆有限公司 | 电气设备工程师 | 哈尔滨市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa112d038cb5261fe5b53e2 |
-| 中车哈尔滨车辆有限公司 | 焊接工艺工程师 | 哈尔滨市 | 本科及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa1122aded00b8cb6981b42 |
-| 中车成型科技（青岛）有限公司 | 2027届其他理工类专业工程师 | 青岛市、威海市 | 本科 | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa102ce42efacd590484a6c |
-| 中车成型科技（青岛）有限公司 | 2027届材料类专业工程师 | 青岛市、威海市 | 本科及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa1023842efacd59048494c |
-| 中车成型科技（青岛）有限公司 | 2027届机械类专业工程师 | 青岛市、威海市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa100545e0f494d82a4d602 |
-| 中车株洲电机有限公司 | 电子信息类【2027届校园招聘】 | 株洲市 | 本科及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa0d80542efacd59048156f |
-| 中车智能交通工程技术有限公司 | 数字化工程师 | 南京市 | 硕士研究生及以上 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9fd53bded00b8cb6968974 |
-| 中车智能交通工程技术有限公司 | 通信/信号设计工程师 | 南京市 | 硕士研究生及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9fd4965e0f494d82a370c2 |
-| 中车大连电力牵引研发中心有限公司 | 牵引产品开发设计师 | 大连市 | 硕士研究生及以上 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9fb4a2ded00b8cb6962246 |
-| 中车大连电力牵引研发中心有限公司 | 电子检修设计师 | 大连市 | 硕士研究生及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9fb4a338cb5261fe5932b1 |
-| 中车大连电力牵引研发中心有限公司 | 电气检修设计师 | 大连市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9fb4a338cb5261fe5932b5 |
-| 中车大连电力牵引研发中心有限公司 | 控制产品开发设计师 | 大连市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9fb4a35e0f494d82a3114f |
-| 中车大连电力牵引研发中心有限公司 | 硬件研发设计师 | 大连市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9fb4a338cb5261fe5932b8 |
-| 中车大连电力牵引研发中心有限公司 | 系统设计师 | 大连市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9fb4a438cb5261fe5932ba |
-| 中车大连电力牵引研发中心有限公司 | 软件研发设计师 | 大连市 | 硕士研究生及以上 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9fb4a238cb5261fe5932ad |
-| 中车大连电力牵引研发中心有限公司 | 电源产品开发设计师 | 大连市 | 硕士研究生及以上 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9fb4a25e0f494d82a3114a |
-| 中车山东风电有限公司 | 研发、工艺工程师（软件、电子信息类） | 北京市、济南市 | 硕士研究生 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9f8fe95e0f494d82a2bcfa |
-| 中车山东风电有限公司 | 研发、工艺工程师（电气、控制类） | 北京市、济南市 | 硕士研究生及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9f8fe838cb5261fe58e497 |
-| 中车新型基础设施投资开发有限公司 | 经管/会计类管培生 | 北京市 | 硕士研究生 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9f75e738cb5261fe58b3b1 |
-| 中车新型基础设施投资开发有限公司 | 电气/工程类管培生 | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9f75e75e0f494d82a28b84 |
-| 中车信息技术有限公司 | 产品经理 | 北京市 | 博士研究生及以上 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab7caef0cfabf2b4c54df8 |
-| 中车数智科技（雄安）有限公司 | 开发工程师 （CAD集成方向） | 保定市 | 硕士研究生 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab7c6d15a82a89c3f6f9ac |
-| 中车株洲电力机车有限公司 | 科创二十六所人工智能算法研发工程师 | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9f72aa38cb5261fe58aca1 |
-| 中车株洲电力机车有限公司 | 科创二十六所智能控制研发工程师 | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9f72ab5e0f494d82a284d7 |
-| 中车数智科技（雄安）有限公司 | 电气工程师 | 保定市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab7c6efea5e04bda6b9d77 |
-| 中车沈阳机车车辆有限公司 | 网络信息管理 | 沈阳市 | 硕士研究生及以上 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa76d565e0f494d82adbc8d |
-| 中车数智科技（雄安）有限公司 | AI开发工程师 | 保定市 | 硕士研究生及以上 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab7c6db6fae46f6757eeb3 |
-| 中车数智科技（雄安）有限公司 | 软件工程师 | 保定市 | 硕士研究生 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab7c6ef0cfabf2b4c54d7d |
-| 中车数智科技（雄安）有限公司 | 硬件工程师 | 保定市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab7c6dfea5e04bda6b9d6e |
-| 中车信息技术有限公司 | 网络安全工程师 | 北京市、青岛市 | 硕士研究生及以上 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab7cadfea5e04bda6b9dda |
-| 中车信息技术有限公司 | AI应用开发工程师 | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab7caf15a82a89c3f6fa1d |
-| 中车永济电机有限公司 | 产品开发工程师 | 西安市、运城市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9f559842efacd590451a09 |
-| 中车永济电机有限公司 | 技术研发工程师 | 北京市、西安市 | 博士研究生 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9f54d638cb5261fe587a5b |
-| 中车南京浦镇车辆有限公司 | 软件设计工程师 | 南京市 | 硕士研究生及以上 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9f543cded00b8cb6956f06 |
-| 中车南京浦镇车辆有限公司 | 质量/售后技术工程师 | 南京市 | 本科及以上 | — |  |  | 测试,电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9f5417ded00b8cb6956ee3 |
-| 科创八所 | 科创八所嵌入式系统工程师（辅助驾驶方向） | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f8dded00b8cb693e643 |
-| 科创八所 | 科创八所能量管理工程师 | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f8dded00b8cb693e645 |
-| 科创六所 | 科创六所智能装备研发工程师 | 北京市 | 硕士研究生及以上 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f8dded00b8cb693e647 |
-| 科创二十九所 | 科创二十九所软件工程师 | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f8f42efacd59043980c |
-| 科创二十九所 | 科创二十九所AI模型算法工程师 | 北京市 | 硕士研究生及以上 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f90ded00b8cb693e658 |
-| 科创二十六所 | 科创二十六所智能控制研发工程师 | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f905e0f494d82a08529 |
-| 科创二十六所 | 科创二十六所人工智能算法研发工程师 | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f9038cb5261fe56eae3 |
-| 科创二十三所 | 科创二十三所具身智能工程师 | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f905e0f494d82a0852d |
-| 科创二十一所 | 科创二十一所电气研发工程师 | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f9138cb5261fe56eae7 |
-| 科创二十所 | 科创二十所智能化研发工程师 | 北京市 | 博士研究生及以上 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f9138cb5261fe56eaed |
-| 科创二十所 | 科创二十所结构健康监测算法研发师 | 北京市 | 博士研究生及以上 | — |  |  | 自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f915e0f494d82a08533 |
-| 科创二十所 | 科创二十所自动驾驶/辅助驾驶算法工程师 | 北京市 | 博士研究生及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f9242efacd590439816 |
-| 科创二十所 | 科创二十所故障诊断与预测算法工程师（应用层算法） | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f9238cb5261fe56eaf1 |
-| 科创十五所 | 科创十五所算法工程师 | 北京市 | 硕士研究生及以上 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f93ded00b8cb693e663 |
-| 中车青岛四方车辆研究所有限公司 | 工艺质量工程师（株洲分公司） | 株洲市 | 硕士研究生 | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e68b3ded00b8cb693b0dc |
-| 中车株洲电力机车有限公司 | 2027届电子电气类专业 | 株洲市 | 本科及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e2d6938cb5261fe564d1d |
-| 中车青岛四方车辆研究所有限公司 | 质量工程师 | 南京市 | 硕士研究生及以上 | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e167fded00b8cb6931641 |
+| 中车西安车辆有限公司 | 工程技术管理 | 西安市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9a8ef95e0f494d829cf119 |
+| 中车沈阳机车车辆有限公司 | 工艺、设备管理 | 沈阳市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa76d57ded00b8cb6a0bc18 |
+| 科创二十二所 | 科创二十二所 车联网平台开发工程师 | 北京市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6af3fc2f500f5e5fedd8cb16 |
+| 中车资阳机车有限公司 | 文化推广专员 | 资阳市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6af13216500f5e5fedd661ab |
+| 沃顿科技股份有限公司 | 设备开发管理工程师 | 贵阳市 |  | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aed8184500f5e5fedb3f271 |
+| 沃顿科技股份有限公司 | 膜产品设计开发工程师 | 贵阳市、南京市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68be711889a3b937c16dd77a |
+| 中车北京二七机车有限公司 | 孵化项目管理专员 | 北京市-丰台区 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa2247642efacd59049e490 |
+| 中车北京二七机车有限公司 | 档案管理专员 | 北京市-丰台区 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa2258dded00b8cb6999a28 |
+| 中车北京二七机车有限公司 | 园区智慧运营 | 北京市-丰台区 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa225835e0f494d82a6834d |
+| 中车戚墅堰机车车辆工艺研究所股份有限公司 | 铸造工程师 | 常州市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6ade9fa5b6fae46f679a584f |
+| 中车青岛四方车辆研究所有限公司 | 产业发展管理（校园招聘） | 青岛市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6acdc7f0b6fae46f6781aca4 |
+| 中国中车（香港）有限公司 | 信息化管理岗 | 北京市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6acca5c5f0cfabf2b4ecdfe3 |
+| 中车唐山机车车辆有限公司 | 电气工程师 | 台州市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6abc79c0fea5e04bda81af2f |
+| 中车大连电力牵引研发中心有限公司 | 数智化工程师 | 大连市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6ab2400d15a82a89c302bf0e |
+| 中车大连电力牵引研发中心有限公司 | 质量技术工程师 | 大连市 |  | — |  |  | 测试,电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6ab2400ef0cfabf2b4d19f3c |
+| 中车大连电力牵引研发中心有限公司 | 电子工艺师 | 大连市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6ab2400ef0cfabf2b4d19f3f |
+| 中车大连电力牵引研发中心有限公司 | 电气工艺师 | 大连市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6ab2400d15a82a89c302bf0b |
+| 广州电力机车有限公司 | 软件设计师 | 广州市-花都区 |  | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aad031015a82a89c3fad6cd |
+| 广州电力机车有限公司 | 液压系统设计师 | 广州市-花都区 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aad030215a82a89c3fad6b3 |
+| 中车工业研究院有限公司 | 共性技术研究工程师 | 北京市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aac980715a82a89c3f8bd4d |
+| 中车广东轨道交通车辆有限公司 | 质量工程师 | 江门市 |  | — |  |  | 测试,电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab537bfea5e04bda6b5385 |
+| 中车广东轨道交通车辆有限公司 | 设计师 | 江门市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab52d7fea5e04bda6b51a2 |
+| 中车广东轨道交通车辆有限公司 | 工艺师 | 江门市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab4ddffea5e04bda6b4839 |
+| 中车广东轨道交通车辆有限公司 | 业务应用数字工程师 | 江门市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab4ba815a82a89c3f6a521 |
+| 中车广东轨道交通车辆有限公司 | 诊断工程师 | 东莞市、佛山市、广州市、惠州市、江门市、清远市、深圳市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab4ad9fea5e04bda6b42f1 |
+| 中车大连机车研究所有限公司 | 工艺质量类（长春） | 长春市 |  | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aaa8a7afea5e04bda6a2a44 |
+| 中车大连机车研究所有限公司 | 研发类（硬件） | 大连市-甘井子区 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aaa863bfea5e04bda6a21a1 |
+| 中车大连机车研究所有限公司 | 质量类 | 大连市-旅顺口区 |  | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aaa859bf0cfabf2b4c3f94b |
+| 中车大连机车研究所有限公司 | 工艺类（电子电气） | 大连市-旅顺口区 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aaa840f15a82a89c3f585e2 |
+| 中车工业研究院有限公司 | 智能工厂技术研究岗 | 北京市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aaa49a215a82a89c3f4f79e |
+| 中车工业研究院有限公司 | 工业人工智能业务架构研究岗 | 北京市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aaa49b315a82a89c3f4f7d0 |
+| 中车工业研究院有限公司 | 智能运维与管理研究岗 | 北京市 |  | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aaa49b5fea5e04bda69832a |
+| 中车工业研究院有限公司 | 数据科学技术研究岗 | 北京市 |  | — |  |  | 自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aaa49b4fea5e04bda698326 |
+| 中车工业研究院有限公司 | 智能平台技术研究岗 | 北京市 |  | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aaa49b415a82a89c3f4f7d4 |
+| 中车工业研究院有限公司 | 智能算法技术研究岗 | 北京市 |  | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aaa49b315a82a89c3f4f7ce |
+| 中车资阳机车有限公司 | 市场开发技术工程师 | 资阳市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68be711889a3b937c16dd7ce |
+| 中车资阳机车有限公司 | 软件开发设计师 | 资阳市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68be711889a3b937c16dd7ca |
+| 中车兰州机车有限公司 | 风电工艺师 （海上钢塔结构） | 百色市、哈密市、酒泉市-玉门市、烟台市-蓬莱市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7d0fd42efacd590526efb |
+| 中车兰州机车有限公司 | 风电工艺师 （陆上混塔结构） | 百色市、哈密市、佳木斯市、酒泉市-玉门市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7d10bded00b8cb6a1d80c |
+| 中车兰州机车有限公司 | 风电工艺师 （陆上钢塔结构） | 百色市、哈密市、佳木斯市、酒泉市-玉门市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7d10cded00b8cb6a1d80f |
+| 中车兰州机车有限公司 | 机车检修工艺师（机械） | 兰州市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7d10dded00b8cb6a1d813 |
+| 中车兰州机车有限公司 | 机车检修工艺师（电气） | 兰州市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7d10b5e0f494d82af2a3c |
+| 中车兰州机车有限公司 | 电气系统设计师 | 兰州市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68b645c489a3b937c1529931 |
+| 中车兰州机车有限公司 | 焊接工艺师 | 兰州市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7d10c38cb5261fe64dd84 |
+| 中车兰州机车有限公司 | 电气工程师 | 兰州市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7d10c5e0f494d82af2a43 |
+| 中车兰州机车有限公司 | 售后服务工程师（机械） | 兰州市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7d122ded00b8cb6a1d843 |
+| 中车兰州机车有限公司 | 售后服务工程师（电气） | 兰州市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7d1215e0f494d82af2a6e |
+| 中车兰州机车有限公司 | 物资信息系统运维工程师 | 兰州市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7d1225e0f494d82af2a75 |
+| 中车时代电动汽车股份有限公司 | 海外服务工程师 | 宁波市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7a37a5e0f494d82ae722d |
+| 中车时代电动汽车股份有限公司 | 电气工艺专员 | 宁波市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7a2065e0f494d82ae6e2a |
+| 中车时代电动汽车股份有限公司 | 电气设计工程师 | 宁波市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7a0bbded00b8cb6a127cb |
+| 中车时代电动汽车股份有限公司 | 软件设计工程师 | 宁波市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7a04f38cb5261fe645acd |
+| 中车时代电动汽车股份有限公司 | 车身骨架设计工程师 | 常德市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa793ff5e0f494d82ae019a |
+| 中车时代电动汽车股份有限公司 | 内外饰设计工程师 | 常德市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa793f6ded00b8cb6a1065b |
+| 中车时代电动汽车股份有限公司 | 车身开闭件设计工程师 | 常德市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa793eb38cb5261fe64393e |
+| 中车时代电动汽车股份有限公司 | 车身附件设计工程师 | 常德市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa793de5e0f494d82ae0160 |
+| 中车时代电动汽车股份有限公司 | 动力附件设计师 | 株洲市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7939642efacd59051caac |
+| 中车时代电动汽车股份有限公司 | 悬架设计师 | 株洲市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa793825e0f494d82ae007f |
+| 中车时代电动汽车股份有限公司 | 转向设计师 | 株洲市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7937238cb5261fe64381b |
+| 中车时代电动汽车股份有限公司 | 水暖设计师 | 株洲市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7934b5e0f494d82adfff6 |
+| 中车时代电动汽车股份有限公司 | 车架设计师 | 株洲市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7933738cb5261fe643788 |
+| 中车时代电动汽车股份有限公司 | 制动设计师 | 株洲市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7932b42efacd59051c983 |
+| 中车时代电动汽车股份有限公司 | 电气工程师 | 株洲市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7928e42efacd59051c7a8 |
+| 中车时代电动汽车股份有限公司 | BMS软件工程师 | 株洲市 |  | — |  |  | 自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7927d38cb5261fe643597 |
+| 中车时代电动汽车股份有限公司 | 云平台运维工程师 | 株洲市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7920bded00b8cb6a10154 |
+| 中车时代电动汽车股份有限公司 | 电气工艺专员 | 常德市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa791c6ded00b8cb6a100ae |
+| 中车时代电动汽车股份有限公司 | 自动化工艺专员 | 常德市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa791a638cb5261fe643379 |
+| 中车时代电动汽车股份有限公司 | 整车调试专员 | 株洲市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7919aded00b8cb6a10041 |
+| 中车时代电动汽车股份有限公司 | 焊接工艺专员 | 株洲市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa7913fded00b8cb6a0ff93 |
+| 中车时代电动汽车股份有限公司 | 智能制造工艺专员 | 常德市、株洲市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa78e9838cb5261fe642c9d |
+| 中车时代电动汽车股份有限公司 | 低压电气工程师 | 株洲市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa78e235e0f494d82adf3c9 |
+| 中车时代电动汽车股份有限公司 | 质量改善工程师 | 宁波市 |  | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa78ceeded00b8cb6a0f711 |
+| 中车时代电动汽车股份有限公司 | 质量策划工程师 | 株洲市 |  | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa78cd542efacd59051b51b |
+| 中车时代电动汽车股份有限公司 | 数字化质量工程师 | 株洲市 |  | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa78c9d42efacd59051b4b6 |
+| 中车时代电动汽车股份有限公司 | 质量体系工程师 | 株洲市 |  | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa78c7d38cb5261fe6428a7 |
+| 中车科技园发展有限公司 | 招商运营 | 全部地区 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa20efdded00b8cb69965f6 |
+| 中车科技园发展有限公司 | 柳州中车长鸣文化科技有限公司信息化管理专员 | 柳州市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa215fcded00b8cb699701a |
+| 中车青岛四方机车车辆股份有限公司 | 力学类工程师 （研发/设计/工艺/质量/数据/算法） | 青岛市-城阳区 |  | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa3bd5542efacd5904c5c96 |
+| 中车国际有限公司 | 质量专员 | 北京市 |  | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa3b9165e0f494d82a938ef |
+| 中车国际有限公司 | 数智供应链业务专员 | 北京市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa3b7b35e0f494d82a9358b |
+| 中车青岛四方机车车辆股份有限公司 | 电气类工程师 （研发/设计/工艺/质量/数据/算法） | 青岛市-城阳区 |  | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa12ac442efacd59048ceda |
+| 中车青岛四方机车车辆股份有限公司 | AI/算法类工程师（研发/设计/工艺/质量/数据/算法） | 青岛市-城阳区 |  | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa12ac6ded00b8cb6986292 |
+| 中车青岛四方机车车辆股份有限公司 | 车辆机械类工程师 （研发/设计/工艺/质量/数据/算法） | 青岛市-城阳区 |  | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa12ac538cb5261fe5b97fe |
+| 中车青岛四方机车车辆股份有限公司 | 控制硬件类工程师（研发/设计/工艺/质量/数据/算法） | 青岛市-城阳区 |  | — |  |  | 测试,电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa12ac55e0f494d82a53271 |
+| 中车青岛四方机车车辆股份有限公司 | 材料化工类工程师 （研发/设计/工艺/质量/数据/算法） | 青岛市-城阳区 |  | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa12ac442efacd59048ced7 |
+| 中车青岛四方机车车辆股份有限公司 | 数字类工程师（研发/设计/工艺/质量/数据/算法） | 青岛市-城阳区 |  | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa12ac538cb5261fe5b9804 |
+| 中车青岛四方机车车辆股份有限公司 | 产线操作岗 | 青岛市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa132085e0f494d82a54486 |
+| 江苏中车氢芯动力科技有限公司 | 系统开发工程师 | 苏州市-张家港市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b055e0f494d82a7412c |
+| 江苏中车氢芯动力科技有限公司 | 电气工程师 | 苏州市-张家港市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b0238cb5261fe5dc48b |
+| 江苏中车氢芯动力科技有限公司 | 软件工程师 | 苏州市-张家港市 |  | — |  |  | 自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b0242efacd5904aacfc |
+| 株洲中车特种装备科技有限公司 | 电气设计师 | 株洲市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b0438cb5261fe5dc49e |
+| 株洲中车特种装备科技有限公司 | 系统设计师 | 株洲市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b05ded00b8cb69a6229 |
+| 株洲中车特种装备科技有限公司 | 机械设计师 | 株洲市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b0538cb5261fe5dc4a4 |
+| 株洲中车特种装备科技有限公司 | 焊接工艺师 | 株洲市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b06ded00b8cb69a6231 |
+| 中车智慧产业投资上海有限公司 | 机械工程师 | 上海市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b0338cb5261fe5dc498 |
+| 中车智慧产业投资上海有限公司 | 软件工程师 | 武汉市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b04ded00b8cb69a621f |
+| 中车智慧产业投资上海有限公司 | 电气调试工程师 | 武汉市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b045e0f494d82a74129 |
+| 中车智慧产业投资上海有限公司 | 机器人调试工程师 | 武汉市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b0438cb5261fe5dc49a |
+| 中车智慧产业投资上海有限公司 | 算法工程师 | 上海市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b0442efacd5904aad0c |
+| 中车智慧产业投资上海有限公司 | 机器视觉工程师 | 上海市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa28b0542efacd5904aad12 |
+| 中车时代电动汽车股份有限公司 | 高压电气工程师 | 株洲市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa24b2538cb5261fe5d2999 |
+| 中车时代电动汽车股份有限公司 | 网络安全管理员 | 株洲市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa244b65e0f494d82a6ac36 |
+| 中车时代电动汽车股份有限公司 | AI开发工程师 | 株洲市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa22b4542efacd59049f623 |
+| 中车时代电动汽车股份有限公司 | 研发质量工程师 | 株洲市 |  | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa2268142efacd59049ea36 |
+| 中车时代电动汽车股份有限公司 | Java/嵌入式工程师（科创22所） | 北京市 |  | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa22623ded00b8cb6999ce3 |
+| 中国中车（香港）有限公司 | 工程技术岗 | 北京市、其他国家/地区 |  | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa2241e5e0f494d82a67ed0 |
+| 中车时代电动汽车股份有限公司 | 整车信息安全测试工程师 | 株洲市 |  | — |  |  | 测试,电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa2145e42efacd59049bd98 |
+| 中车时代电动汽车股份有限公司 | 整车道路试验工程师 | 株洲市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa211bb5e0f494d82a650bc |
+| 中车时代电动汽车股份有限公司 | 电驱动试验工程师 | 株洲市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa210165e0f494d82a64e63 |
+| 中车北京南口机械有限公司 | 电气工程师 | 北京市-昌平区 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa205465e0f494d82a63bc7 |
+| 中车北京南口机械有限公司 | 市场开发 | 北京市-昌平区 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa2049b5e0f494d82a63b2a |
+| 中车智能交通运营管理有限公司 | 运营维保管理岗 | 无锡市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa1363d38cb5261fe5bac18 |
+| 中车大连机车研究所有限公司 | 研发类（软件） | 大连市-甘井子区 |  | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa114da42efacd5904870b3 |
+| 中车大连机车研究所有限公司 | 研发类（电子电气） | 大连市-甘井子区 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa8ccf0fea5e04bda666342 |
+| 中车哈尔滨车辆有限公司 | 软件工程师 | 哈尔滨市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa1131938cb5261fe5b548a |
+| 中车哈尔滨车辆有限公司 | 电气设备工程师 | 哈尔滨市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa112d038cb5261fe5b53e2 |
+| 中车哈尔滨车辆有限公司 | 焊接工艺工程师 | 哈尔滨市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa1122aded00b8cb6981b42 |
+| 中车成型科技（青岛）有限公司 | 2027届其他理工类专业工程师 | 青岛市、威海市 |  | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa102ce42efacd590484a6c |
+| 中车成型科技（青岛）有限公司 | 2027届材料类专业工程师 | 青岛市、威海市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa1023842efacd59048494c |
+| 中车成型科技（青岛）有限公司 | 2027届机械类专业工程师 | 青岛市、威海市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa100545e0f494d82a4d602 |
+| 中车株洲电机有限公司 | 电子信息类【2027届校园招聘】 | 株洲市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa0d80542efacd59048156f |
+| 中车智能交通工程技术有限公司 | 数字化工程师 | 南京市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9fd53bded00b8cb6968974 |
+| 中车智能交通工程技术有限公司 | 通信/信号设计工程师 | 南京市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9fd4965e0f494d82a370c2 |
+| 中车大连电力牵引研发中心有限公司 | 牵引产品开发设计师 | 大连市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9fb4a2ded00b8cb6962246 |
+| 中车大连电力牵引研发中心有限公司 | 电子检修设计师 | 大连市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9fb4a338cb5261fe5932b1 |
+| 中车大连电力牵引研发中心有限公司 | 电气检修设计师 | 大连市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9fb4a338cb5261fe5932b5 |
+| 中车大连电力牵引研发中心有限公司 | 控制产品开发设计师 | 大连市 |  | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9fb4a35e0f494d82a3114f |
+| 中车大连电力牵引研发中心有限公司 | 硬件研发设计师 | 大连市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9fb4a338cb5261fe5932b8 |
+| 中车大连电力牵引研发中心有限公司 | 系统设计师 | 大连市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9fb4a438cb5261fe5932ba |
+| 中车大连电力牵引研发中心有限公司 | 软件研发设计师 | 大连市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9fb4a238cb5261fe5932ad |
+| 中车大连电力牵引研发中心有限公司 | 电源产品开发设计师 | 大连市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9fb4a25e0f494d82a3114a |
+| 中车山东风电有限公司 | 研发、工艺工程师（软件、电子信息类） | 北京市、济南市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9f8fe95e0f494d82a2bcfa |
+| 中车山东风电有限公司 | 研发、工艺工程师（电气、控制类） | 北京市、济南市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9f8fe838cb5261fe58e497 |
+| 中车新型基础设施投资开发有限公司 | 经管/会计类管培生 | 北京市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9f75e738cb5261fe58b3b1 |
+| 中车新型基础设施投资开发有限公司 | 电气/工程类管培生 | 北京市 |  | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9f75e75e0f494d82a28b84 |
+| 中车信息技术有限公司 | 产品经理 | 北京市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab7caef0cfabf2b4c54df8 |
+| 中车数智科技（雄安）有限公司 | 开发工程师 （CAD集成方向） | 保定市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab7c6d15a82a89c3f6f9ac |
+| 中车株洲电力机车有限公司 | 科创二十六所人工智能算法研发工程师 | 北京市 |  | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9f72aa38cb5261fe58aca1 |
+| 中车株洲电力机车有限公司 | 科创二十六所智能控制研发工程师 | 北京市 |  | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9f72ab5e0f494d82a284d7 |
+| 中车数智科技（雄安）有限公司 | 电气工程师 | 保定市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab7c6efea5e04bda6b9d77 |
+| 中车沈阳机车车辆有限公司 | 网络信息管理 | 沈阳市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aa76d565e0f494d82adbc8d |
+| 中车数智科技（雄安）有限公司 | AI开发工程师 | 保定市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab7c6db6fae46f6757eeb3 |
+| 中车数智科技（雄安）有限公司 | 软件工程师 | 保定市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab7c6ef0cfabf2b4c54d7d |
+| 中车数智科技（雄安）有限公司 | 硬件工程师 | 保定市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab7c6dfea5e04bda6b9d6e |
+| 中车信息技术有限公司 | 网络安全工程师 | 北京市、青岛市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab7cadfea5e04bda6b9dda |
+| 中车信息技术有限公司 | AI应用开发工程师 | 北京市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6aab7caf15a82a89c3f6fa1d |
+| 中车永济电机有限公司 | 产品开发工程师 | 西安市、运城市 |  | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9f559842efacd590451a09 |
+| 中车永济电机有限公司 | 技术研发工程师 | 北京市、西安市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9f54d638cb5261fe587a5b |
+| 中车南京浦镇车辆有限公司 | 软件设计工程师 | 南京市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9f543cded00b8cb6956f06 |
+| 中车南京浦镇车辆有限公司 | 质量/售后技术工程师 | 南京市 |  | — |  |  | 测试,电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9f5417ded00b8cb6956ee3 |
+| 科创八所 | 科创八所嵌入式系统工程师（辅助驾驶方向） | 北京市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f8dded00b8cb693e643 |
+| 科创八所 | 科创八所能量管理工程师 | 北京市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f8dded00b8cb693e645 |
+| 科创六所 | 科创六所智能装备研发工程师 | 北京市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f8dded00b8cb693e647 |
+| 科创二十九所 | 科创二十九所软件工程师 | 北京市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f8f42efacd59043980c |
+| 科创二十九所 | 科创二十九所AI模型算法工程师 | 北京市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f90ded00b8cb693e658 |
+| 科创二十六所 | 科创二十六所智能控制研发工程师 | 北京市 |  | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f905e0f494d82a08529 |
+| 科创二十六所 | 科创二十六所人工智能算法研发工程师 | 北京市 |  | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f9038cb5261fe56eae3 |
+| 科创二十三所 | 科创二十三所具身智能工程师 | 北京市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f905e0f494d82a0852d |
+| 科创二十一所 | 科创二十一所电气研发工程师 | 北京市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f9138cb5261fe56eae7 |
+| 科创二十所 | 科创二十所智能化研发工程师 | 北京市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f9138cb5261fe56eaed |
+| 科创二十所 | 科创二十所结构健康监测算法研发师 | 北京市 |  | — |  |  | 自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f915e0f494d82a08533 |
+| 科创二十所 | 科创二十所自动驾驶/辅助驾驶算法工程师 | 北京市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f9242efacd590439816 |
+| 科创二十所 | 科创二十所故障诊断与预测算法工程师（应用层算法） | 北京市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f9238cb5261fe56eaf1 |
+| 科创十五所 | 科创十五所算法工程师 | 北京市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e7f93ded00b8cb693e663 |
+| 中车青岛四方车辆研究所有限公司 | 工艺质量工程师（株洲分公司） | 株洲市 |  | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e68b3ded00b8cb693b0dc |
+| 中车株洲电力机车有限公司 | 2027届电子电气类专业 | 株洲市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e2d6938cb5261fe564d1d |
+| 中车青岛四方车辆研究所有限公司 | 质量工程师 | 南京市 |  | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9e167fded00b8cb6931641 |
 | 中车株洲电力机车研究所有限公司 | 软件工程师 | 北京市、长沙市、上海市、无锡市、西安市、宜宾市、株洲市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9f80345e0f494d82a2a23c |
-| 中车株洲电力机车研究所有限公司 | 电气工程师 | 北京市、长沙市、上海市、无锡市、西安市、宜宾市、株洲市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9a1f4bded00b8cb68f7d7c |
-| 中车青岛四方车辆研究所有限公司 | 机器人运动控制算法工程师 | 青岛市 | 硕士研究生 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9935d55e09b14b2756c22e |
-| 中车长江铜陵车辆有限公司 | 机电技术岗 | 铜陵市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a980eaee804fa0faefe156b |
-| 中车长江铜陵车辆有限公司 | 工艺技术岗（机电） | 铜陵市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a980dc5e804fa0faefe145f |
-| 中车长江铜陵车辆有限公司 | 工艺技术岗（材料） | 铜陵市 | 本科及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a980df2829af219b7da08a6 |
-| 中车常州车辆有限公司 | 车辆造修工艺师 | 常州市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68c25db789a3b937c177d62a |
-| 中车常州车辆有限公司 | 项目管理专员 | 常州市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a980343829af219b7d9ef21 |
-| 中车常州车辆有限公司 | 精益管理专员 | 常州市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9802d7829af219b7d9eec8 |
-| 中车常州车辆有限公司 | 通用技术工艺师 | 常州市 | 本科及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9801fc829af219b7d9edf3 |
-| 中车常州车辆有限公司 | 新产业工艺师 | 常州市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a98010fe804fa0faefe084e |
-| 中车眉山车辆有限公司 | 电控研发工程师 | 眉山市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a97c46f829af219b7d88ac3 |
-| 中车眉山车辆有限公司 | 机械研发工程师 | 眉山市 | 硕士研究生及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9793ac5e09b14b275138d8 |
-| 中车株洲车辆有限公司 | 电气工程师 | 株洲市-荷塘区 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68c39c60720ec02682a1dd33 |
-| 中车大同电力机车有限公司 | 电气工程师 | 大同市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a978559829af219b7d7e06b |
-| 中车大同电力机车有限公司 | 机械工程师 | 大同市 | 本科及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a978558e804fa0faefbb2cb |
-| 中车大同电力机车有限公司 | 材料工程师 | 大同市 | 本科及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a978557e804fa0faefbb2c5 |
-| 中车大同电力机车有限公司 | 计算机工程师 | 大同市 | 本科及以上 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9785585e09b14b27511a28 |
-| 中车大同电力机车有限公司 | 赛德公司-焊接工程师 | 北京市 | 本科及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a978558829af219b7d7e066 |
-| 中车大同电力机车有限公司 | 赛德公司-电气研发工程师 | 北京市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9785595e09b14b27511a2e |
-| 中车大同电力机车有限公司 | 赛德公司-结构设计师 | 北京市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a97855a5e09b14b27511a30 |
-| 中车大同电力机车有限公司 | 爱碧玺公司-工程师（研发、工艺、电气、机械） | 大同市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9785595e09b14b27511a2b |
-| 科创十五所 | 科创十五所信息技术工程师 | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68ba5b9989a3b937c166fa31 |
-| 中车唐山机车车辆有限公司 | 机械技术设计师 | 北京市-海淀区、天津市-河西区、唐山市-丰润区、唐山市-路南区 | 硕士研究生 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a96ac32829af219b7d7180c |
-| 中车唐山机车车辆有限公司 | 信息技术工程师 | 北京市-海淀区、天津市-河西区、唐山市-丰润区、唐山市-路南区 | 硕士研究生 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a96ac33e804fa0faefab236 |
-| 中车唐山机车车辆有限公司 | 电气技术工程师 | 北京市-海淀区、天津市-河西区、唐山市-丰润区、唐山市-路南区 | 硕士研究生 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a96ac33e804fa0faefab238 |
-| 中车启航新能源技术有限公司 | 电气、自动化类 | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68c8d203720ec02682af7c7a |
-| 中车启航新能源技术有限公司 | 机械、力学类 | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68c8d203778ced4f394cf79e |
-| 中车启航新能源技术有限公司 | 电子信息、计算机类 | 北京市 | 硕士研究生及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68c8d20389a3b937c18d6a8c |
-| 中车大连机车车辆有限公司 | 算法工程师 | 大连市 | 硕士研究生及以上 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a962a3e829af219b7d43b5b |
-| 中车大连机车车辆有限公司 | 产品研发工程师（电气） | 大连市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a962a3d829af219b7d43b54 |
-| 中车大连机车车辆有限公司 | 产品研发工程师（机械） | 大连市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a962a3ce804fa0faef6366e |
-| 中车洛阳机车有限公司 | 信息安全治理技术师 | 洛阳市 | 本科及以上 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a955454e804fa0faef5467c |
-| 中车洛阳机车有限公司 | 材料工艺师 | 洛阳市 | 本科及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a95530fe804fa0faef54441 |
-| 中车洛阳机车有限公司 | 机械工艺师 | 洛阳市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a955271e804fa0faef543b8 |
-| 中车洛阳机车有限公司 | 电气工艺师 | 洛阳市 | 本科及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9551745e09b14b274c08e6 |
-| 中车长春轨道客车股份有限公司 | 网络安全工程师 | 长春市 | 本科及以上 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9542b35e09b14b274bee36 |
-| 中车长春轨道客车股份有限公司 | 电气质量工技术程师 | 长春市 | 硕士研究生及以上 | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9542b4e804fa0faef52ec6 |
-| 中车长春轨道客车股份有限公司 | 机械质量技术工程师 | 长春市 | 硕士研究生及以上 | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9542b4e804fa0faef52ec8 |
-| 中车长春轨道客车股份有限公司 | 转向架质量技术工程师 | 长春市 | 本科及以上 | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9542b4829af219b7d2dc53 |
-| 中车长春轨道客车股份有限公司 | 乘客信息系统工程师 | 长春市 | 本科及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9542b3829af219b7d2dc48 |
-| 中车长春轨道客车股份有限公司 | 负载管理及控制保护工程师 | 长春市 | 本科及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9542b45e09b14b274bee3d |
-| 中车长春轨道客车股份有限公司 | 软件测试工程师(2027校园招聘) | 长春市 | 本科及以上 | — |  |  | 测试,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9542b4829af219b7d2dc51 |
-| 中车长春轨道客车股份有限公司 | 网络控制及人机交互工程师 | 长春市 | 本科及以上 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9542b45e09b14b274bee40 |
-| 中车长春轨道客车股份有限公司 | 数据软件专业设计师 | 长春市 | 硕士研究生及以上 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9542b0e804fa0faef52eb4 |
-| 中车长春轨道客车股份有限公司 | 智能通信专业设计师 | 长春市 | 硕士研究生及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9542b15e09b14b274bee20 |
-| 中车戚墅堰机车车辆工艺研究所股份有限公司 | 电气类（2027届） | 常州市 | 本科及以上 | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a95482ee804fa0faef53714 |
-| 中车戚墅堰机车车辆工艺研究所股份有限公司 | 机械类（2027届） | 常州市 | 本科及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a95481b829af219b7d2e4bb |
-| 中车齐齐哈尔车辆有限公司 | 智控研发工程师 | 大连市 | 硕士研究生 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a90e59c4315481304d8ae98 |
-| 中车齐齐哈尔车辆有限公司 | 结构研发工程师 | 北京市、大连市 | 硕士研究生 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a90e4e068cc6f624f7b68e3 |
-| 中车齐齐哈尔车辆有限公司 | 软件工程师 | 齐齐哈尔市 | 硕士研究生及以上 | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a90e3e34315481304d8ab76 |
-| 中车齐齐哈尔车辆有限公司 | 设备运维工程师 | 齐齐哈尔市 | 本科及以上 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a90e3224315481304d8aa7e |
-| 中车成都机车车辆有限公司 | 检修（售后）工程师(电气、自动化类) | 成都市、重庆市、昆明市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68bfe05f778ced4f3930fa4c |
-| 中车成都机车车辆有限公司 | 检修（售后）工程师（机械、车辆工程） | 成都市、重庆市、昆明市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a8bf53e1ad6db7cf834ba45 |
-| 中车成都机车车辆有限公司 | 电气工艺师/设计师 | 成都市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a8bf3e61ad6db7cf834b907 |
-| 中车成都机车车辆有限公司 | 组装工艺师/设计师 | 成都市 | 本科及以上 | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a8bf36768cc6f624f74356d |
-| 中车青岛四方车辆研究所有限公司 | 博士后-电接触方向 | 青岛市 | 博士研究生 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a8808501ad6db7cf81f89d0 |
-| 中车青岛四方车辆研究所有限公司 | 博士后-视觉算法方向 | 青岛市 | 博士研究生 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a88076568cc6f624f61e3a0 |
-| 中车青岛四方车辆研究所有限公司 | 博士后-具身智能方向 | 青岛市 | 博士研究生 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a8806891ad6db7cf81f888c |
-| 中车青岛四方车辆研究所有限公司 | 售后工程师 | 青岛市 | 硕士研究生 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a8801cc1ad6db7cf81f84f4 |
-| 中车青岛四方车辆研究所有限公司 | 质量工程师 | 青岛市 | 硕士研究生 | — |  |  | 测试,电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a91201c1ad6db7cf840e2c4 |
-| 中车青岛四方车辆研究所有限公司 | 焊接工程师 | 青岛市 | 硕士研究生 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a8800944315481304b97405 |
-| 中车青岛四方车辆研究所有限公司 | 工艺工程师 | 青岛市 | 硕士研究生 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a88001768cc6f624f61d940 |
-| 中车青岛四方车辆研究所有限公司 | 人工智能工程师 | 青岛市 | 硕士研究生 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a87fee04315481304b972ee |
-| 中车青岛四方车辆研究所有限公司 | 算法工程师 | 青岛市 | 硕士研究生 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a87fe074315481304b97257 |
-| 中车青岛四方车辆研究所有限公司 | 电气研发工程师 | 青岛市 | 硕士研究生 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a87fd781ad6db7cf81f8213 |
-| 中车青岛四方车辆研究所有限公司 | 软硬件开发工程师 | 青岛市 | 硕士研究生 | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a87fa2b1ad6db7cf81f7f9a |
-| 中车株洲电力机车有限公司 | 电子电气类设计师（博士专场） | 株洲市 | 博士研究生 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a6f0fe468cc6f624f160c32 |
-| 中车戚墅堰机车有限公司 | 电气设计师 | 常州市 | 硕士研究生及以上 | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=69b15ea98e515379dc117b62 |
-| 常州铁道职业技术学院 | 电气控制工程教师 | 常州市 | 博士研究生 | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=69b8c958e49e0e559fba9e35 |
+| 中车株洲电力机车研究所有限公司 | 电气工程师 | 北京市、长沙市、上海市、无锡市、西安市、宜宾市、株洲市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9a1f4bded00b8cb68f7d7c |
+| 中车青岛四方车辆研究所有限公司 | 机器人运动控制算法工程师 | 青岛市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9935d55e09b14b2756c22e |
+| 中车长江铜陵车辆有限公司 | 机电技术岗 | 铜陵市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a980eaee804fa0faefe156b |
+| 中车长江铜陵车辆有限公司 | 工艺技术岗（机电） | 铜陵市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a980dc5e804fa0faefe145f |
+| 中车长江铜陵车辆有限公司 | 工艺技术岗（材料） | 铜陵市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a980df2829af219b7da08a6 |
+| 中车常州车辆有限公司 | 车辆造修工艺师 | 常州市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68c25db789a3b937c177d62a |
+| 中车常州车辆有限公司 | 项目管理专员 | 常州市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a980343829af219b7d9ef21 |
+| 中车常州车辆有限公司 | 精益管理专员 | 常州市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9802d7829af219b7d9eec8 |
+| 中车常州车辆有限公司 | 通用技术工艺师 | 常州市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9801fc829af219b7d9edf3 |
+| 中车常州车辆有限公司 | 新产业工艺师 | 常州市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a98010fe804fa0faefe084e |
+| 中车眉山车辆有限公司 | 电控研发工程师 | 眉山市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a97c46f829af219b7d88ac3 |
+| 中车眉山车辆有限公司 | 机械研发工程师 | 眉山市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9793ac5e09b14b275138d8 |
+| 中车株洲车辆有限公司 | 电气工程师 | 株洲市-荷塘区 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68c39c60720ec02682a1dd33 |
+| 中车大同电力机车有限公司 | 电气工程师 | 大同市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a978559829af219b7d7e06b |
+| 中车大同电力机车有限公司 | 机械工程师 | 大同市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a978558e804fa0faefbb2cb |
+| 中车大同电力机车有限公司 | 材料工程师 | 大同市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a978557e804fa0faefbb2c5 |
+| 中车大同电力机车有限公司 | 计算机工程师 | 大同市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9785585e09b14b27511a28 |
+| 中车大同电力机车有限公司 | 赛德公司-焊接工程师 | 北京市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a978558829af219b7d7e066 |
+| 中车大同电力机车有限公司 | 赛德公司-电气研发工程师 | 北京市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9785595e09b14b27511a2e |
+| 中车大同电力机车有限公司 | 赛德公司-结构设计师 | 北京市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a97855a5e09b14b27511a30 |
+| 中车大同电力机车有限公司 | 爱碧玺公司-工程师（研发、工艺、电气、机械） | 大同市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9785595e09b14b27511a2b |
+| 科创十五所 | 科创十五所信息技术工程师 | 北京市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68ba5b9989a3b937c166fa31 |
+| 中车唐山机车车辆有限公司 | 机械技术设计师 | 北京市-海淀区、天津市-河西区、唐山市-丰润区、唐山市-路南区 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a96ac32829af219b7d7180c |
+| 中车唐山机车车辆有限公司 | 信息技术工程师 | 北京市-海淀区、天津市-河西区、唐山市-丰润区、唐山市-路南区 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a96ac33e804fa0faefab236 |
+| 中车唐山机车车辆有限公司 | 电气技术工程师 | 北京市-海淀区、天津市-河西区、唐山市-丰润区、唐山市-路南区 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a96ac33e804fa0faefab238 |
+| 中车启航新能源技术有限公司 | 电气、自动化类 | 北京市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68c8d203720ec02682af7c7a |
+| 中车启航新能源技术有限公司 | 机械、力学类 | 北京市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68c8d203778ced4f394cf79e |
+| 中车启航新能源技术有限公司 | 电子信息、计算机类 | 北京市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68c8d20389a3b937c18d6a8c |
+| 中车大连机车车辆有限公司 | 算法工程师 | 大连市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a962a3e829af219b7d43b5b |
+| 中车大连机车车辆有限公司 | 产品研发工程师（电气） | 大连市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a962a3d829af219b7d43b54 |
+| 中车大连机车车辆有限公司 | 产品研发工程师（机械） | 大连市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a962a3ce804fa0faef6366e |
+| 中车洛阳机车有限公司 | 信息安全治理技术师 | 洛阳市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a955454e804fa0faef5467c |
+| 中车洛阳机车有限公司 | 材料工艺师 | 洛阳市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a95530fe804fa0faef54441 |
+| 中车洛阳机车有限公司 | 机械工艺师 | 洛阳市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a955271e804fa0faef543b8 |
+| 中车洛阳机车有限公司 | 电气工艺师 | 洛阳市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9551745e09b14b274c08e6 |
+| 中车长春轨道客车股份有限公司 | 网络安全工程师 | 长春市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9542b35e09b14b274bee36 |
+| 中车长春轨道客车股份有限公司 | 电气质量工技术程师 | 长春市 |  | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9542b4e804fa0faef52ec6 |
+| 中车长春轨道客车股份有限公司 | 机械质量技术工程师 | 长春市 |  | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9542b4e804fa0faef52ec8 |
+| 中车长春轨道客车股份有限公司 | 转向架质量技术工程师 | 长春市 |  | — |  |  | 测试 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9542b4829af219b7d2dc53 |
+| 中车长春轨道客车股份有限公司 | 乘客信息系统工程师 | 长春市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9542b3829af219b7d2dc48 |
+| 中车长春轨道客车股份有限公司 | 负载管理及控制保护工程师 | 长春市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9542b45e09b14b274bee3d |
+| 中车长春轨道客车股份有限公司 | 软件测试工程师(2027校园招聘) | 长春市 |  | — |  |  | 测试,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9542b4829af219b7d2dc51 |
+| 中车长春轨道客车股份有限公司 | 网络控制及人机交互工程师 | 长春市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9542b45e09b14b274bee40 |
+| 中车长春轨道客车股份有限公司 | 数据软件专业设计师 | 长春市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9542b0e804fa0faef52eb4 |
+| 中车长春轨道客车股份有限公司 | 智能通信专业设计师 | 长春市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a9542b15e09b14b274bee20 |
+| 中车戚墅堰机车车辆工艺研究所股份有限公司 | 电气类（2027届） | 常州市 |  | — |  |  | 电子信息,自动化,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a95482ee804fa0faef53714 |
+| 中车戚墅堰机车车辆工艺研究所股份有限公司 | 机械类（2027届） | 常州市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a95481b829af219b7d2e4bb |
+| 中车齐齐哈尔车辆有限公司 | 智控研发工程师 | 大连市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a90e59c4315481304d8ae98 |
+| 中车齐齐哈尔车辆有限公司 | 结构研发工程师 | 北京市、大连市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a90e4e068cc6f624f7b68e3 |
+| 中车齐齐哈尔车辆有限公司 | 软件工程师 | 齐齐哈尔市 |  | — |  |  | 软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a90e3e34315481304d8ab76 |
+| 中车齐齐哈尔车辆有限公司 | 设备运维工程师 | 齐齐哈尔市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a90e3224315481304d8aa7e |
+| 中车成都机车车辆有限公司 | 检修（售后）工程师(电气、自动化类) | 成都市、重庆市、昆明市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=68bfe05f778ced4f3930fa4c |
+| 中车成都机车车辆有限公司 | 检修（售后）工程师（机械、车辆工程） | 成都市、重庆市、昆明市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a8bf53e1ad6db7cf834ba45 |
+| 中车成都机车车辆有限公司 | 电气工艺师/设计师 | 成都市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a8bf3e61ad6db7cf834b907 |
+| 中车成都机车车辆有限公司 | 组装工艺师/设计师 | 成都市 |  | — |  |  | 自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a8bf36768cc6f624f74356d |
+| 中车青岛四方车辆研究所有限公司 | 博士后-电接触方向 | 青岛市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a8808501ad6db7cf81f89d0 |
+| 中车青岛四方车辆研究所有限公司 | 博士后-视觉算法方向 | 青岛市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a88076568cc6f624f61e3a0 |
+| 中车青岛四方车辆研究所有限公司 | 博士后-具身智能方向 | 青岛市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a8806891ad6db7cf81f888c |
+| 中车青岛四方车辆研究所有限公司 | 售后工程师 | 青岛市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a8801cc1ad6db7cf81f84f4 |
+| 中车青岛四方车辆研究所有限公司 | 质量工程师 | 青岛市 |  | — |  |  | 测试,电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a91201c1ad6db7cf840e2c4 |
+| 中车青岛四方车辆研究所有限公司 | 焊接工程师 | 青岛市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a8800944315481304b97405 |
+| 中车青岛四方车辆研究所有限公司 | 工艺工程师 | 青岛市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a88001768cc6f624f61d940 |
+| 中车青岛四方车辆研究所有限公司 | 人工智能工程师 | 青岛市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a87fee04315481304b972ee |
+| 中车青岛四方车辆研究所有限公司 | 算法工程师 | 青岛市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a87fe074315481304b97257 |
+| 中车青岛四方车辆研究所有限公司 | 电气研发工程师 | 青岛市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a87fd781ad6db7cf81f8213 |
+| 中车青岛四方车辆研究所有限公司 | 软硬件开发工程师 | 青岛市 |  | — |  |  | 电子信息,软件/嵌入式 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a87fa2b1ad6db7cf81f7f9a |
+| 中车株洲电力机车有限公司 | 电子电气类设计师（博士专场） | 株洲市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=6a6f0fe468cc6f624f160c32 |
+| 中车戚墅堰机车有限公司 | 电气设计师 | 常州市 |  | — |  |  | 电子信息,自动化 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=69b15ea98e515379dc117b62 |
+| 常州铁道职业技术学院 | 电气控制工程教师 | 常州市 |  | — |  |  | 电子信息 | https://crrc.hotjob.cn/64d47c466202cc36e27a52d4/pb/posDetail.html?postId=69b8c958e49e0e559fba9e35 |
 
 ## 二、按目标城市
 
 ### 大连（40 个）
 
 - 中车大连机车车辆有限公司｜焊工（None）
-- 中车大连机车车辆有限公司｜铸造工（大专）
-- 中车大连电力牵引研发中心有限公司｜数智化工程师（本科及以上）
-- 中车大连电力牵引研发中心有限公司｜质量技术工程师（本科及以上）
-- 中车大连电力牵引研发中心有限公司｜电子工艺师（本科及以上）
-- 中车大连电力牵引研发中心有限公司｜电气工艺师（本科及以上）
-- 中车大连机车研究所有限公司｜管理类（人力）（本科及以上）
-- 中车大连机车研究所有限公司｜支持技术类（采购、能源）（本科及以上）
-- 中车大连机车研究所有限公司｜管理类（法务）（硕士研究生及以上）
-- 中车大连机车研究所有限公司｜管理类（财务）（硕士研究生及以上）
-- 中车大连机车研究所有限公司｜工艺类（机加工）（本科及以上）
-- 中车大连机车研究所有限公司｜研发类（硬件）（硕士研究生及以上）
-- 中车大连机车研究所有限公司｜质量类（本科及以上）
-- 中车大连机车研究所有限公司｜工艺类（组装）（本科及以上）
-- 中车大连机车研究所有限公司｜管理类（宣传）（本科及以上）
-- 中车大连机车研究所有限公司｜工艺类（电子电气）（本科及以上）
-- 中车大连机车车辆有限公司｜基础研究设计师 （轴承）（博士研究生及以上）
-- 中车大连机车研究所有限公司｜研发类（机械）（硕士研究生及以上）
-- 中车大连机车研究所有限公司｜研发类（软件）（硕士研究生及以上）
-- 中车大连机车研究所有限公司｜研发类（电子电气）（硕士研究生及以上）
-- 中车大连电力牵引研发中心有限公司｜牵引产品开发设计师（硕士研究生及以上）
-- 中车大连电力牵引研发中心有限公司｜电子检修设计师（硕士研究生及以上）
-- 中车大连电力牵引研发中心有限公司｜电气检修设计师（硕士研究生及以上）
-- 中车大连电力牵引研发中心有限公司｜控制产品开发设计师（硕士研究生及以上）
-- 中车大连电力牵引研发中心有限公司｜硬件研发设计师（硕士研究生及以上）
-- 中车大连电力牵引研发中心有限公司｜系统设计师（硕士研究生及以上）
-- 中车大连电力牵引研发中心有限公司｜软件研发设计师（硕士研究生及以上）
-- 中车大连电力牵引研发中心有限公司｜电源产品开发设计师（硕士研究生及以上）
-- 中车大连机车车辆有限公司｜区域销售经理（海外）（本科及以上）
-- 中车大连机车车辆有限公司｜财务管理专员（硕士研究生）
-- 中车大连机车车辆有限公司｜法律合规专员（硕士研究生）
-- 中车大连机车车辆有限公司｜算法工程师（硕士研究生及以上）
-- 中车大连机车车辆有限公司｜售后服务工程师（本科及以上）
-- 中车大连机车车辆有限公司｜工艺工程师（本科及以上）
-- 中车大连机车车辆有限公司｜产品研发工程师（电气）（硕士研究生及以上）
-- 中车大连机车车辆有限公司｜产品研发工程师（机械）（硕士研究生及以上）
-- 中车齐齐哈尔车辆有限公司｜智控研发工程师（硕士研究生）
-- 中车齐齐哈尔车辆有限公司｜起重机研发工程师（硕士研究生）
-- 中车齐齐哈尔车辆有限公司｜结构研发工程师（硕士研究生）
-- 中车齐齐哈尔车辆有限公司｜产品工艺工程师（本科及以上）
+- 中车大连机车车辆有限公司｜铸造工（None）
+- 中车大连电力牵引研发中心有限公司｜数智化工程师（None）
+- 中车大连电力牵引研发中心有限公司｜质量技术工程师（None）
+- 中车大连电力牵引研发中心有限公司｜电子工艺师（None）
+- 中车大连电力牵引研发中心有限公司｜电气工艺师（None）
+- 中车大连机车研究所有限公司｜管理类（人力）（None）
+- 中车大连机车研究所有限公司｜支持技术类（采购、能源）（None）
+- 中车大连机车研究所有限公司｜管理类（法务）（None）
+- 中车大连机车研究所有限公司｜管理类（财务）（None）
+- 中车大连机车研究所有限公司｜工艺类（机加工）（None）
+- 中车大连机车研究所有限公司｜研发类（硬件）（None）
+- 中车大连机车研究所有限公司｜质量类（None）
+- 中车大连机车研究所有限公司｜工艺类（组装）（None）
+- 中车大连机车研究所有限公司｜管理类（宣传）（None）
+- 中车大连机车研究所有限公司｜工艺类（电子电气）（None）
+- 中车大连机车车辆有限公司｜基础研究设计师 （轴承）（None）
+- 中车大连机车研究所有限公司｜研发类（机械）（None）
+- 中车大连机车研究所有限公司｜研发类（软件）（None）
+- 中车大连机车研究所有限公司｜研发类（电子电气）（None）
+- 中车大连电力牵引研发中心有限公司｜牵引产品开发设计师（None）
+- 中车大连电力牵引研发中心有限公司｜电子检修设计师（None）
+- 中车大连电力牵引研发中心有限公司｜电气检修设计师（None）
+- 中车大连电力牵引研发中心有限公司｜控制产品开发设计师（None）
+- 中车大连电力牵引研发中心有限公司｜硬件研发设计师（None）
+- 中车大连电力牵引研发中心有限公司｜系统设计师（None）
+- 中车大连电力牵引研发中心有限公司｜软件研发设计师（None）
+- 中车大连电力牵引研发中心有限公司｜电源产品开发设计师（None）
+- 中车大连机车车辆有限公司｜区域销售经理（海外）（None）
+- 中车大连机车车辆有限公司｜财务管理专员（None）
+- 中车大连机车车辆有限公司｜法律合规专员（None）
+- 中车大连机车车辆有限公司｜算法工程师（None）
+- 中车大连机车车辆有限公司｜售后服务工程师（None）
+- 中车大连机车车辆有限公司｜工艺工程师（None）
+- 中车大连机车车辆有限公司｜产品研发工程师（电气）（None）
+- 中车大连机车车辆有限公司｜产品研发工程师（机械）（None）
+- 中车齐齐哈尔车辆有限公司｜智控研发工程师（None）
+- 中车齐齐哈尔车辆有限公司｜起重机研发工程师（None）
+- 中车齐齐哈尔车辆有限公司｜结构研发工程师（None）
+- 中车齐齐哈尔车辆有限公司｜产品工艺工程师（None）
 
 ### 沈阳（4 个）
 
-- 中车沈阳机车车辆有限公司｜工艺、设备管理（本科及以上）
-- 中车洛阳机车有限公司｜技能操作类岗位（本科）
-- 中车沈阳机车车辆有限公司｜网络信息管理（硕士研究生及以上）
-- 中车沈阳机车车辆有限公司｜财务会计（本科及以上）
+- 中车沈阳机车车辆有限公司｜工艺、设备管理（None）
+- 中车洛阳机车有限公司｜技能操作类岗位（None）
+- 中车沈阳机车车辆有限公司｜网络信息管理（None）
+- 中车沈阳机车车辆有限公司｜财务会计（None）
 
 ### 长春（98 个）
 
-- 中车长春轨道客车股份有限公司｜海外业务专员（本科及以上）
-- 中车长春轨道客车股份有限公司｜海外-技术诊断工程师（本科及以上）
-- 中车大连机车研究所有限公司｜工艺质量类（长春）（本科及以上）
-- 中车长春轨道客车股份有限公司｜税务筹划专员（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜费用预算管理专员（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜经济责任审计专员（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜数字化审计专员（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜合同审计专员（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜法律事务专员（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜合规管理专员（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜合同管理专员（本科及以上）
-- 中车长春轨道客车股份有限公司｜有限元强度分析工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜传动系统设计工程师（本科及以上）
-- 中车长春轨道客车股份有限公司｜轴承技术应用工程师（本科及以上）
-- 中车长春轨道客车股份有限公司｜轮轴设计工程师（本科及以上）
-- 中车长春轨道客车股份有限公司｜售后技术诊断工程师（本科及以上）
-- 中车长春轨道客车股份有限公司｜检修分解车型主管（本科及以上）
-- 中车长春轨道客车股份有限公司｜检修分解车型工程师（本科及以上）
-- 中车长春轨道客车股份有限公司｜焊接监督工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜失效分析系统工程师（本科及以上）
-- 中车长春轨道客车股份有限公司｜设备工程师（本科及以上）
-- 中车长春轨道客车股份有限公司｜建筑管理工程师（电气专业）（本科及以上）
-- 中车长春轨道客车股份有限公司｜机加工艺师（本科及以上）
-- 中车长春轨道客车股份有限公司｜冲压工艺师（本科及以上）
-- 中车长春轨道客车股份有限公司｜电力工艺主管（本科及以上）
-- 中车长春轨道客车股份有限公司｜特种设备检验专业工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜车体车型工艺师（本科及以上）
-- 中车长春轨道客车股份有限公司｜电气调试车型工艺师（本科及以上）
-- 中车长春轨道客车股份有限公司｜装配车型工艺师（本科及以上）
-- 中车长春轨道客车股份有限公司｜城铁部件检修系统工艺师（本科及以上）
-- 中车长春轨道客车股份有限公司｜调试工艺师（本科及以上）
-- 中车长春轨道客车股份有限公司｜装配工艺师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜智能制造系统工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜转向架系统工艺创新工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜智能制造工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜数字化产线工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜车电工艺师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜调试工艺师（制动）（本科及以上）
-- 中车长春轨道客车股份有限公司｜调试工艺师（数智化）（本科及以上）
-- 中车长春轨道客车股份有限公司｜调试工艺师（电气）（本科及以上）
-- 中车长春轨道客车股份有限公司｜碳中和科学与工程（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜物流规划设计（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜人工智能工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜网络安全工程师（本科及以上）
-- 中车长春轨道客车股份有限公司｜数据治理工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜数据架构工程师（经营类）（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜大数据工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜电气质量工技术程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜机械质量技术工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜转向架质量技术工程师（本科及以上）
-- 中车长春轨道客车股份有限公司｜电磁兼容工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜车辆动力学工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜结构强度工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜结构失效分析师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜紧固技术工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜多物理场仿真工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜车体设计工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜内装设计工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜门窗设备设计工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜暖通空调设计工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜司机室前端设计工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜焊接智能化产线车型工艺师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜铝车体工艺师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜钢车体工艺师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜化工工艺师（本科及以上）
-- 中车长春轨道客车股份有限公司｜先进加工技术/智能制造加工工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜牵引系统集成匹配工程师（本科及以上）
-- 中车长春轨道客车股份有限公司｜牵引仿真及试验工程师（本科及以上）
-- 中车长春轨道客车股份有限公司｜弓网匹配工程师（本科及以上）
-- 中车长春轨道客车股份有限公司｜乘客信息系统工程师（本科及以上）
-- 中车长春轨道客车股份有限公司｜传感器技术工程师（本科及以上）
-- 中车长春轨道客车股份有限公司｜电气布线工程师（本科及以上）
-- 中车长春轨道客车股份有限公司｜负载管理及控制保护工程师（本科及以上）
-- 中车长春轨道客车股份有限公司｜软件测试工程师(2027校园招聘)（本科及以上）
-- 中车长春轨道客车股份有限公司｜网络控制及人机交互工程师（本科及以上）
-- 中车长春轨道客车股份有限公司｜电气技术系统工程师（博士研究生）
-- 中车长春轨道客车股份有限公司｜悬浮技术系统工程师（博士研究生）
-- 中车长春轨道客车股份有限公司｜悬浮技术工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜结构检修设计师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜转向架检修设计师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜制动检修设计师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜智能运维设计师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜电气检修设计师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜限界技术工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜声学技术工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜构架结构设计工程师（本科及以上）
-- 中车长春轨道客车股份有限公司｜数据分析工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜基础制动及仿真分析技术/制动专业设计师（本科及以上）
-- 中车长春轨道客车股份有限公司｜数据软件专业设计师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜新型能源专业设计师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜新型材料专业设计师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜智能通信专业设计师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜综合监控系统工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜场段设备系统工程师（硕士研究生及以上）
-- 中车长春轨道客车股份有限公司｜工业造型设计师（本科及以上）
-- 中车长春轨道客车股份有限公司｜人机工程设计师（本科及以上）
-- 中车长春轨道客车股份有限公司｜RAMS技术设计师（本科及以上）
-- 中车长春轨道客车股份有限公司｜系统工程主管（本科及以上）
+- 中车长春轨道客车股份有限公司｜海外业务专员（None）
+- 中车长春轨道客车股份有限公司｜海外-技术诊断工程师（None）
+- 中车大连机车研究所有限公司｜工艺质量类（长春）（None）
+- 中车长春轨道客车股份有限公司｜税务筹划专员（None）
+- 中车长春轨道客车股份有限公司｜费用预算管理专员（None）
+- 中车长春轨道客车股份有限公司｜经济责任审计专员（None）
+- 中车长春轨道客车股份有限公司｜数字化审计专员（None）
+- 中车长春轨道客车股份有限公司｜合同审计专员（None）
+- 中车长春轨道客车股份有限公司｜法律事务专员（None）
+- 中车长春轨道客车股份有限公司｜合规管理专员（None）
+- 中车长春轨道客车股份有限公司｜合同管理专员（None）
+- 中车长春轨道客车股份有限公司｜有限元强度分析工程师（None）
+- 中车长春轨道客车股份有限公司｜传动系统设计工程师（None）
+- 中车长春轨道客车股份有限公司｜轴承技术应用工程师（None）
+- 中车长春轨道客车股份有限公司｜轮轴设计工程师（None）
+- 中车长春轨道客车股份有限公司｜售后技术诊断工程师（None）
+- 中车长春轨道客车股份有限公司｜检修分解车型主管（None）
+- 中车长春轨道客车股份有限公司｜检修分解车型工程师（None）
+- 中车长春轨道客车股份有限公司｜焊接监督工程师（None）
+- 中车长春轨道客车股份有限公司｜失效分析系统工程师（None）
+- 中车长春轨道客车股份有限公司｜设备工程师（None）
+- 中车长春轨道客车股份有限公司｜建筑管理工程师（电气专业）（None）
+- 中车长春轨道客车股份有限公司｜机加工艺师（None）
+- 中车长春轨道客车股份有限公司｜冲压工艺师（None）
+- 中车长春轨道客车股份有限公司｜电力工艺主管（None）
+- 中车长春轨道客车股份有限公司｜特种设备检验专业工程师（None）
+- 中车长春轨道客车股份有限公司｜车体车型工艺师（None）
+- 中车长春轨道客车股份有限公司｜电气调试车型工艺师（None）
+- 中车长春轨道客车股份有限公司｜装配车型工艺师（None）
+- 中车长春轨道客车股份有限公司｜城铁部件检修系统工艺师（None）
+- 中车长春轨道客车股份有限公司｜调试工艺师（None）
+- 中车长春轨道客车股份有限公司｜装配工艺师（None）
+- 中车长春轨道客车股份有限公司｜智能制造系统工程师（None）
+- 中车长春轨道客车股份有限公司｜转向架系统工艺创新工程师（None）
+- 中车长春轨道客车股份有限公司｜智能制造工程师（None）
+- 中车长春轨道客车股份有限公司｜数字化产线工程师（None）
+- 中车长春轨道客车股份有限公司｜车电工艺师（None）
+- 中车长春轨道客车股份有限公司｜调试工艺师（制动）（None）
+- 中车长春轨道客车股份有限公司｜调试工艺师（数智化）（None）
+- 中车长春轨道客车股份有限公司｜调试工艺师（电气）（None）
+- 中车长春轨道客车股份有限公司｜碳中和科学与工程（None）
+- 中车长春轨道客车股份有限公司｜物流规划设计（None）
+- 中车长春轨道客车股份有限公司｜人工智能工程师（None）
+- 中车长春轨道客车股份有限公司｜网络安全工程师（None）
+- 中车长春轨道客车股份有限公司｜数据治理工程师（None）
+- 中车长春轨道客车股份有限公司｜数据架构工程师（经营类）（None）
+- 中车长春轨道客车股份有限公司｜大数据工程师（None）
+- 中车长春轨道客车股份有限公司｜电气质量工技术程师（None）
+- 中车长春轨道客车股份有限公司｜机械质量技术工程师（None）
+- 中车长春轨道客车股份有限公司｜转向架质量技术工程师（None）
+- 中车长春轨道客车股份有限公司｜电磁兼容工程师（None）
+- 中车长春轨道客车股份有限公司｜车辆动力学工程师（None）
+- 中车长春轨道客车股份有限公司｜结构强度工程师（None）
+- 中车长春轨道客车股份有限公司｜结构失效分析师（None）
+- 中车长春轨道客车股份有限公司｜紧固技术工程师（None）
+- 中车长春轨道客车股份有限公司｜多物理场仿真工程师（None）
+- 中车长春轨道客车股份有限公司｜车体设计工程师（None）
+- 中车长春轨道客车股份有限公司｜内装设计工程师（None）
+- 中车长春轨道客车股份有限公司｜门窗设备设计工程师（None）
+- 中车长春轨道客车股份有限公司｜暖通空调设计工程师（None）
+- 中车长春轨道客车股份有限公司｜司机室前端设计工程师（None）
+- 中车长春轨道客车股份有限公司｜焊接智能化产线车型工艺师（None）
+- 中车长春轨道客车股份有限公司｜铝车体工艺师（None）
+- 中车长春轨道客车股份有限公司｜钢车体工艺师（None）
+- 中车长春轨道客车股份有限公司｜化工工艺师（None）
+- 中车长春轨道客车股份有限公司｜先进加工技术/智能制造加工工程师（None）
+- 中车长春轨道客车股份有限公司｜牵引系统集成匹配工程师（None）
+- 中车长春轨道客车股份有限公司｜牵引仿真及试验工程师（None）
+- 中车长春轨道客车股份有限公司｜弓网匹配工程师（None）
+- 中车长春轨道客车股份有限公司｜乘客信息系统工程师（None）
+- 中车长春轨道客车股份有限公司｜传感器技术工程师（None）
+- 中车长春轨道客车股份有限公司｜电气布线工程师（None）
+- 中车长春轨道客车股份有限公司｜负载管理及控制保护工程师（None）
+- 中车长春轨道客车股份有限公司｜软件测试工程师(2027校园招聘)（None）
+- 中车长春轨道客车股份有限公司｜网络控制及人机交互工程师（None）
+- 中车长春轨道客车股份有限公司｜电气技术系统工程师（None）
+- 中车长春轨道客车股份有限公司｜悬浮技术系统工程师（None）
+- 中车长春轨道客车股份有限公司｜悬浮技术工程师（None）
+- 中车长春轨道客车股份有限公司｜结构检修设计师（None）
+- 中车长春轨道客车股份有限公司｜转向架检修设计师（None）
+- 中车长春轨道客车股份有限公司｜制动检修设计师（None）
+- 中车长春轨道客车股份有限公司｜智能运维设计师（None）
+- 中车长春轨道客车股份有限公司｜电气检修设计师（None）
+- 中车长春轨道客车股份有限公司｜限界技术工程师（None）
+- 中车长春轨道客车股份有限公司｜声学技术工程师（None）
+- 中车长春轨道客车股份有限公司｜构架结构设计工程师（None）
+- 中车长春轨道客车股份有限公司｜数据分析工程师（None）
+- 中车长春轨道客车股份有限公司｜基础制动及仿真分析技术/制动专业设计师（None）
+- 中车长春轨道客车股份有限公司｜数据软件专业设计师（None）
+- 中车长春轨道客车股份有限公司｜新型能源专业设计师（None）
+- 中车长春轨道客车股份有限公司｜新型材料专业设计师（None）
+- 中车长春轨道客车股份有限公司｜智能通信专业设计师（None）
+- 中车长春轨道客车股份有限公司｜综合监控系统工程师（None）
+- 中车长春轨道客车股份有限公司｜场段设备系统工程师（None）
+- 中车长春轨道客车股份有限公司｜工业造型设计师（None）
+- 中车长春轨道客车股份有限公司｜人机工程设计师（None）
+- 中车长春轨道客车股份有限公司｜RAMS技术设计师（None）
+- 中车长春轨道客车股份有限公司｜系统工程主管（None）
 
 ### 北京（98 个）
 
-- 中国中车（香港）有限公司｜海外项目采购及价格测算工程师（硕士研究生及以上）
-- 中国中车（香港）有限公司｜合同管理专员（硕士研究生及以上）
-- 科创二十二所｜科创二十二所 车联网平台开发工程师（硕士研究生及以上）
-- 中车北京二七机车有限公司｜文化资源管理（硕士研究生及以上）
-- 中车北京二七机车有限公司｜园区招商专员（硕士研究生及以上）
-- 中车北京二七机车有限公司｜孵化项目管理专员（硕士研究生及以上）
-- 中车北京二七机车有限公司｜档案管理专员（硕士研究生及以上）
-- 中车北京二七机车有限公司｜园区智慧运营（硕士研究生及以上）
-- 中车北京南口机械有限公司｜工艺工程师（本科及以上）
+- 中国中车（香港）有限公司｜海外项目采购及价格测算工程师（None）
+- 中国中车（香港）有限公司｜合同管理专员（None）
+- 科创二十二所｜科创二十二所 车联网平台开发工程师（None）
+- 中车北京二七机车有限公司｜文化资源管理（None）
+- 中车北京二七机车有限公司｜园区招商专员（None）
+- 中车北京二七机车有限公司｜孵化项目管理专员（None）
+- 中车北京二七机车有限公司｜档案管理专员（None）
+- 中车北京二七机车有限公司｜园区智慧运营（None）
+- 中车北京南口机械有限公司｜工艺工程师（None）
 - 中国中车（香港）有限公司｜进出口项目专员（None）
-- 中国中车（香港）有限公司｜信息化管理岗（硕士研究生及以上）
-- 中车工业研究院有限公司｜共性技术研究工程师（硕士研究生及以上）
-- 中车工业研究院有限公司｜产品技术平台研究工程师（博士研究生及以上）
-- 中车工业研究院有限公司｜品牌管理（博士研究生及以上）
-- 中车工业研究院有限公司｜企业管理（博士研究生及以上）
-- 中车工业研究院有限公司｜新产业研究岗（博士研究生及以上）
-- 中车工业研究院有限公司｜轨道交通产业研究岗（博士研究生及以上）
-- 中车工业研究院有限公司｜智库建设岗（博士研究生及以上）
-- 中车工业研究院有限公司｜政策研究岗（博士研究生及以上）
-- 中车工业研究院有限公司｜智能工厂技术研究岗（硕士研究生及以上）
-- 中车工业研究院有限公司｜工业人工智能业务架构研究岗（硕士研究生及以上）
-- 中车工业研究院有限公司｜智能运维与管理研究岗（硕士研究生及以上）
-- 中车工业研究院有限公司｜数据科学技术研究岗（硕士研究生及以上）
-- 中车工业研究院有限公司｜智能研发技术研究岗（硕士研究生及以上）
-- 中车工业研究院有限公司｜智能平台技术研究岗（硕士研究生及以上）
-- 中车工业研究院有限公司｜智能算法技术研究岗（博士研究生及以上）
-- 中车国际有限公司｜DLS业务技术管理专员（硕士研究生及以上）
-- 中车国际有限公司｜质量专员（硕士研究生及以上）
-- 中车国际有限公司｜营销专员（硕士研究生及以上）
-- 中车国际有限公司｜数智供应链业务专员（硕士研究生及以上）
-- 中车国际有限公司｜运营专员（硕士研究生及以上）
-- 沃顿科技股份有限公司｜膜产品国际销售岗（本科及以上）
-- 中车时代电动汽车股份有限公司｜Java/嵌入式工程师（科创22所）（硕士研究生及以上）
-- 中国中车（香港）有限公司｜财务管理岗（硕士研究生及以上）
-- 中国中车（香港）有限公司｜工程技术岗（硕士研究生及以上）
-- 中国中车（香港）有限公司｜法务合规岗（硕士研究生及以上）
-- 中车北京南口机械有限公司｜研发工程师（本科及以上）
-- 中车北京南口机械有限公司｜电气工程师（本科及以上）
-- 中车北京南口机械有限公司｜产品技术管理（本科及以上）
-- 中车北京南口机械有限公司｜市场开发（本科及以上）
-- 中车北京二七车辆有限公司｜园区管理（本科及以上）
-- 中车北京二七车辆有限公司｜运营管理（本科及以上）
-- 中车北京二七车辆有限公司｜规划管理（本科）
-- 中车山东风电有限公司｜研发、工艺工程师（材料类）（硕士研究生）
-- 中车山东风电有限公司｜研发、工艺工程师（机械、力学、能源动力类）（硕士研究生及以上）
-- 中车山东风电有限公司｜研发、工艺工程师（软件、电子信息类）（硕士研究生）
-- 中车山东风电有限公司｜研发、工艺工程师（电气、控制类）（硕士研究生及以上）
-- 中车新型基础设施投资开发有限公司｜经管/会计类管培生（硕士研究生）
-- 中车新型基础设施投资开发有限公司｜电气/工程类管培生（硕士研究生及以上）
-- 中车信息技术有限公司｜产品经理（博士研究生及以上）
-- 中车株洲电力机车有限公司｜科创二十六所人工智能算法研发工程师（硕士研究生及以上）
-- 中车株洲电力机车有限公司｜科创二十六所智能控制研发工程师（硕士研究生及以上）
-- 中车信息技术有限公司｜网络安全工程师（硕士研究生及以上）
-- 中车信息技术有限公司｜AI应用开发工程师（硕士研究生及以上）
-- 中车永济电机有限公司｜技术研发工程师（博士研究生）
-- 科创八所｜科创八所嵌入式系统工程师（辅助驾驶方向）（硕士研究生及以上）
-- 科创八所｜科创八所能量管理工程师（硕士研究生及以上）
-- 科创六所｜科创六所智能装备研发工程师（硕士研究生及以上）
-- 科创二十九所｜科创二十九所仿真工程师（硕士研究生及以上）
-- 科创二十九所｜科创二十九所软件工程师（硕士研究生及以上）
-- 科创二十九所｜科创二十九所AI模型算法工程师（硕士研究生及以上）
-- 科创二十六所｜科创二十六所智能控制研发工程师（硕士研究生及以上）
-- 科创二十六所｜科创二十六所人工智能算法研发工程师（硕士研究生及以上）
-- 科创二十三所｜科创二十三所具身智能工程师（硕士研究生及以上）
-- 科创二十三所｜科创二十三所先进材料与装备研发工程师（硕士研究生及以上）
-- 科创二十一所｜科创二十一所总体和底盘工程师（硕士研究生及以上）
-- 科创二十一所｜科创二十一所电气研发工程师（硕士研究生及以上）
-- 科创二十所｜科创二十所科学计算算法工程师（博士研究生及以上）
-- 科创二十所｜科创二十所智能化研发工程师（博士研究生及以上）
-- 科创二十所｜科创二十所结构健康监测算法研发师（博士研究生及以上）
-- 科创二十所｜科创二十所自动驾驶/辅助驾驶算法工程师（博士研究生及以上）
-- 科创二十所｜科创二十所故障诊断与预测算法工程师（应用层算法）（硕士研究生及以上）
-- 株洲时代新材料科技股份有限公司｜科创十九所材料工程师（硕士研究生及以上）
-- 科创十六所｜科创十六所车辆研发工程师（硕士研究生及以上）
-- 科创十五所｜科创十五所算法工程师（硕士研究生及以上）
-- 科创十所｜科创十所CAE设计师（硕士研究生及以上）
-- 科创十所｜科创十所机械传动设计师（硕士研究生及以上）
+- 中国中车（香港）有限公司｜信息化管理岗（None）
+- 中车工业研究院有限公司｜共性技术研究工程师（None）
+- 中车工业研究院有限公司｜产品技术平台研究工程师（None）
+- 中车工业研究院有限公司｜品牌管理（None）
+- 中车工业研究院有限公司｜企业管理（None）
+- 中车工业研究院有限公司｜新产业研究岗（None）
+- 中车工业研究院有限公司｜轨道交通产业研究岗（None）
+- 中车工业研究院有限公司｜智库建设岗（None）
+- 中车工业研究院有限公司｜政策研究岗（None）
+- 中车工业研究院有限公司｜智能工厂技术研究岗（None）
+- 中车工业研究院有限公司｜工业人工智能业务架构研究岗（None）
+- 中车工业研究院有限公司｜智能运维与管理研究岗（None）
+- 中车工业研究院有限公司｜数据科学技术研究岗（None）
+- 中车工业研究院有限公司｜智能研发技术研究岗（None）
+- 中车工业研究院有限公司｜智能平台技术研究岗（None）
+- 中车工业研究院有限公司｜智能算法技术研究岗（None）
+- 中车国际有限公司｜DLS业务技术管理专员（None）
+- 中车国际有限公司｜质量专员（None）
+- 中车国际有限公司｜营销专员（None）
+- 中车国际有限公司｜数智供应链业务专员（None）
+- 中车国际有限公司｜运营专员（None）
+- 沃顿科技股份有限公司｜膜产品国际销售岗（None）
+- 中车时代电动汽车股份有限公司｜Java/嵌入式工程师（科创22所）（None）
+- 中国中车（香港）有限公司｜财务管理岗（None）
+- 中国中车（香港）有限公司｜工程技术岗（None）
+- 中国中车（香港）有限公司｜法务合规岗（None）
+- 中车北京南口机械有限公司｜研发工程师（None）
+- 中车北京南口机械有限公司｜电气工程师（None）
+- 中车北京南口机械有限公司｜产品技术管理（None）
+- 中车北京南口机械有限公司｜市场开发（None）
+- 中车北京二七车辆有限公司｜园区管理（None）
+- 中车北京二七车辆有限公司｜运营管理（None）
+- 中车北京二七车辆有限公司｜规划管理（None）
+- 中车山东风电有限公司｜研发、工艺工程师（材料类）（None）
+- 中车山东风电有限公司｜研发、工艺工程师（机械、力学、能源动力类）（None）
+- 中车山东风电有限公司｜研发、工艺工程师（软件、电子信息类）（None）
+- 中车山东风电有限公司｜研发、工艺工程师（电气、控制类）（None）
+- 中车新型基础设施投资开发有限公司｜经管/会计类管培生（None）
+- 中车新型基础设施投资开发有限公司｜电气/工程类管培生（None）
+- 中车信息技术有限公司｜产品经理（None）
+- 中车株洲电力机车有限公司｜科创二十六所人工智能算法研发工程师（None）
+- 中车株洲电力机车有限公司｜科创二十六所智能控制研发工程师（None）
+- 中车信息技术有限公司｜网络安全工程师（None）
+- 中车信息技术有限公司｜AI应用开发工程师（None）
+- 中车永济电机有限公司｜技术研发工程师（None）
+- 科创八所｜科创八所嵌入式系统工程师（辅助驾驶方向）（None）
+- 科创八所｜科创八所能量管理工程师（None）
+- 科创六所｜科创六所智能装备研发工程师（None）
+- 科创二十九所｜科创二十九所仿真工程师（None）
+- 科创二十九所｜科创二十九所软件工程师（None）
+- 科创二十九所｜科创二十九所AI模型算法工程师（None）
+- 科创二十六所｜科创二十六所智能控制研发工程师（None）
+- 科创二十六所｜科创二十六所人工智能算法研发工程师（None）
+- 科创二十三所｜科创二十三所具身智能工程师（None）
+- 科创二十三所｜科创二十三所先进材料与装备研发工程师（None）
+- 科创二十一所｜科创二十一所总体和底盘工程师（None）
+- 科创二十一所｜科创二十一所电气研发工程师（None）
+- 科创二十所｜科创二十所科学计算算法工程师（None）
+- 科创二十所｜科创二十所智能化研发工程师（None）
+- 科创二十所｜科创二十所结构健康监测算法研发师（None）
+- 科创二十所｜科创二十所自动驾驶/辅助驾驶算法工程师（None）
+- 科创二十所｜科创二十所故障诊断与预测算法工程师（应用层算法）（None）
+- 株洲时代新材料科技股份有限公司｜科创十九所材料工程师（None）
+- 科创十六所｜科创十六所车辆研发工程师（None）
+- 科创十五所｜科创十五所算法工程师（None）
+- 科创十所｜科创十所CAE设计师（None）
+- 科创十所｜科创十所机械传动设计师（None）
 - 中车株洲电力机车研究所有限公司｜材料工程师（None）
 - 中车株洲电力机车研究所有限公司｜软件工程师（None）
-- 中车株洲电力机车研究所有限公司｜机械工程师（本科及以上）
-- 中车株洲电力机车研究所有限公司｜电气工程师（本科及以上）
-- 中车大同电力机车有限公司｜赛德公司-焊接工程师（本科及以上）
-- 中车大同电力机车有限公司｜赛德公司-电气研发工程师（本科及以上）
-- 中车大同电力机车有限公司｜赛德公司-结构设计师（本科及以上）
-- 科创十五所｜科创十五所信息技术工程师（硕士研究生及以上）
-- 中车唐山机车车辆有限公司｜机械技术设计师（硕士研究生）
-- 中车唐山机车车辆有限公司｜信息技术工程师（硕士研究生）
-- 中车唐山机车车辆有限公司｜电气技术工程师（硕士研究生）
-- 中车唐山机车车辆有限公司｜研发设计（博士研究生）
-- 中车启航新能源技术有限公司｜电气、自动化类（硕士研究生及以上）
-- 中车启航新能源技术有限公司｜机械、力学类（硕士研究生及以上）
-- 中车启航新能源技术有限公司｜电子信息、计算机类（硕士研究生及以上）
-- 中车启航新能源技术有限公司｜船舶与海洋工程类（硕士研究生及以上）
-- 中车齐齐哈尔车辆有限公司｜结构研发工程师（硕士研究生）
-- 中车齐齐哈尔车辆有限公司｜业务经理（硕士研究生及以上）
-- 中车株洲电力机车有限公司｜人工智能类设计师（博士专场）（博士研究生）
-- 沃顿科技股份有限公司｜销售工程师（本科）
-- 中车科技创新（北京）有限公司｜科创十九所材料工程师（硕士研究生及以上）
+- 中车株洲电力机车研究所有限公司｜机械工程师（None）
+- 中车株洲电力机车研究所有限公司｜电气工程师（None）
+- 中车大同电力机车有限公司｜赛德公司-焊接工程师（None）
+- 中车大同电力机车有限公司｜赛德公司-电气研发工程师（None）
+- 中车大同电力机车有限公司｜赛德公司-结构设计师（None）
+- 科创十五所｜科创十五所信息技术工程师（None）
+- 中车唐山机车车辆有限公司｜机械技术设计师（None）
+- 中车唐山机车车辆有限公司｜信息技术工程师（None）
+- 中车唐山机车车辆有限公司｜电气技术工程师（None）
+- 中车唐山机车车辆有限公司｜研发设计（None）
+- 中车启航新能源技术有限公司｜电气、自动化类（None）
+- 中车启航新能源技术有限公司｜机械、力学类（None）
+- 中车启航新能源技术有限公司｜电子信息、计算机类（None）
+- 中车启航新能源技术有限公司｜船舶与海洋工程类（None）
+- 中车齐齐哈尔车辆有限公司｜结构研发工程师（None）
+- 中车齐齐哈尔车辆有限公司｜业务经理（None）
+- 中车株洲电力机车有限公司｜人工智能类设计师（博士专场）（None）
+- 沃顿科技股份有限公司｜销售工程师（None）
+- 中车科技创新（北京）有限公司｜科创十九所材料工程师（None）
 
 ## 三、维度命中分布
 
